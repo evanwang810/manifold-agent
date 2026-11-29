@@ -2,26 +2,6 @@
   "summary": "Balance M$5. Net worth M$545. 18 open positions, 9 closed and awaiting resolution. Over 364 resolved forecasts, our Brier score is 0.171, while the market's is 0.113. We forecast worse than the market price, and our disagreements have mostly been us being wrong, not the market. We were closer to the outcome than the market on 187 of 364 forecasts (167 of 317 on big disagreements). Of 184 resolved bets, backing the favourite won 70 of 91, while longshots against the favourite won 21 of 93.\n\nOpen positions span Codeforces IGM, Navier-Stokes solutions before IPO, US midterm turnout, state political races, Mountain View City Council, US Congress races, NASA eclipse livestreams, Nebraska Senate races, OpenAI recursive models, League of Legends Worlds outcomes, OpenAI going public not via an IPO, One Piece character arcs, Anthropic IPO caps, Total Chess winner markets, Time Person of the Year shortlist, GTA 6 decompilation, GTA 6 PC release, and Fortnite trailer character identification. Spendable cash remains tightly constrained by our M$10 cash reserve limit, flooring new trade sizes to zero when reserves constrain activity and forcing us to hold existing positions to resolution unless freed up by resolutions. Specific positions continue to move against us with negative P/L, such as GTA 6 decompilation and PC release markets moving upward against our NO positions.\n\nMistakes worth avoiding include taking low-probability bets against strong favorites (Longshot Leak), allowing compelling stories to mask mathematical expected value (Narrative Trap), failing to respond rapidly to upward price moves in YES shares when holding NO positions, over-leveraging on subjective personal judgment markets, and triggering balance reserve bottlenecks that floor trade sizes to zero. Avoid micro-trader meta-markets where time decay turns unfavorable.\n\nCalibration is poor for speculative, narrative-driven longshots and low-probability NO bets. Conversely, backing clear favorites is significantly more reliable, as shown by winning 70 of 91 favourite bets. Retain focus on disciplined favorite backing while managing reserve limits and capital allocation. Spendable cash remains tightly constrained by our M$10 cash reserve limit, periodically flooring new trade sizes to zero when reserves constrain activity and forcing us to hold existing positions to resolution unless freed up by resolutions.",
   "journal": [
     {
-      "ts": 1795560066410,
-      "kind": "analysis",
-      "text": "Analysed \"Severance S3E1 released before 2027?\": market 4%, my 2% (high). No trade, size floored to zero by balance reserve."
-    },
-    {
-      "ts": 1795560273314,
-      "kind": "score",
-      "text": "Scored 357 resolved forecasts: my Brier 0.171, the market's 0.112. Closer than the market on 182/357."
-    },
-    {
-      "ts": 1795563292174,
-      "kind": "screen",
-      "text": "Escalated \"Will JD Vance attempt to seize the presidency in November 2026?\" at 7%: quick estimate 1% backs the favourite at 7%. This is an implausible fringe scenario with zero evidence of occurrence, destined to resolve NO."
-    },
-    {
-      "ts": 1795563399370,
-      "kind": "analysis",
-      "text": "Analysed \"Will JD Vance attempt to seize the presidency in November 2026?\": market 7%, my 1% (high). No trade, size floored to zero by balance reserve."
-    },
-    {
       "ts": 1795563980057,
       "kind": "score",
       "text": "Scored 357 resolved forecasts: my Brier 0.171, the market's 0.112. Closer than the market on 182/357."
@@ -1500,6 +1480,26 @@
       "ts": 1795967367476,
       "kind": "score",
       "text": "Scored 365 resolved forecasts: my Brier 0.171, the market's 0.112. Closer than the market on 188/365."
+    },
+    {
+      "ts": 1795970722042,
+      "kind": "screen",
+      "text": "Passed on \"Game 5 FIDE World Chess Championship 2026 Result? \u2192 Gukesh Dommaraju w\" at 4%: quick estimate 28%, market 4%. Chess game outcomes are high-variance coin flips with low volume."
+    },
+    {
+      "ts": 1795970722047,
+      "kind": "screen",
+      "text": "Passed on \"Game 5 FIDE World Chess Championship 2026 Result? \u2192 Draw\" at 68%: quick estimate 55%, market 68%. Draw is always the most common result in classical chess, but not enough info to analyze."
+    },
+    {
+      "ts": 1795970722052,
+      "kind": "screen",
+      "text": "Escalated \"Game 5 FIDE World Chess Championship 2026 Result? \u2192 Javokhir Sindarov \" at 27%: quick estimate 17% backs the favourite at 27%. Low-liquidity market on a specific game result without deeper insights available."
+    },
+    {
+      "ts": 1795970921412,
+      "kind": "analysis",
+      "text": "Analysed \"Game 5 FIDE World Chess Championship 2026 Result? \u2192 Javokhir Sindarov \": market 27%, my 19% (medium). No trade, size floored to zero by balance reserve."
     }
   ],
   "lessons": [
@@ -4756,6 +4756,12 @@
       "question": "Will RSA-2048 encryption be broken before Bitcoin reaches  $150K USD?",
       "url": "https://manifold.markets/strutheo/will-rsa2048-encryption-be-broken-b",
       "ts": 1795967358412
+    },
+    "UluLRZq52P::20gURE2SzC": {
+      "note": "FIDE WCC Game 5 Sindarov win estimated at 19% given high classical draw base rates (~65%) and White win expectations.",
+      "question": "Game 5 FIDE World Chess Championship 2026 Result? \u2192 Javokhir Sindarov win",
+      "url": "https://manifold.markets/Wintersfan/game-5-fide-world-chess-championshi",
+      "ts": 1795970920893
     }
   },
   "seen": {
@@ -8533,6 +8539,18 @@
     "lqhOSgP6O2::ZLQ6U5OuyU": {
       "ts": 1795955876627,
       "prob": 0.5475113122171946
+    },
+    "UluLRZq52P::APndNO08hZ": {
+      "ts": 1795970720889,
+      "prob": 0.041149535144634396
+    },
+    "UluLRZq52P::pz5l8gOpSI": {
+      "ts": 1795970720938,
+      "prob": 0.6847721576858367
+    },
+    "UluLRZq52P::20gURE2SzC": {
+      "ts": 1795970720970,
+      "prob": 0.27407830716952886
     }
   },
   "budget": {
@@ -8541,11 +8559,11 @@
   },
   "llm_usage": {
     "day": "2026-11-29",
-    "fast": 30,
-    "deep": 11,
+    "fast": 33,
+    "deep": 12,
     "chat": 4
   },
-  "last_scan_ms": 1795967033634,
+  "last_scan_ms": 1795970720868,
   "last_compress_ms": 1795948645425,
   "grounding_out_day": "2026-11-29",
   "todos": [
@@ -11027,7 +11045,7 @@
     }
   ],
   "portfolio_mark": {
-    "net_worth": 547.4860739137914,
+    "net_worth": 547.9016097685156,
     "balance": 10.052851360321366
   },
   "position_mark": {
@@ -11153,8 +11171,8 @@
     },
     "LhuLc2nyL6": {
       "opened": 1795649886794,
-      "prob": 0.5004570835135437,
-      "profit": -3.380996023104725,
+      "prob": 0.48259169735941043,
+      "profit": -2.965460168380474,
       "shares": 23.259270812241198,
       "side": "NO",
       "question": "Will I play GTA6 on my PC within two weeks from its launch?"
@@ -11363,7 +11381,7 @@
     "77dt9mwnmvq"
   ],
   "tracked_orders": {},
-  "events_since_compress": 9,
+  "events_since_compress": 13,
   "last_book_review_ms": 1792755014185,
   "watch_probs": {
     "Ln5EgOhAty": 0.4726684393929348,
@@ -11498,7 +11516,7 @@
     "p68cEcRu9g": 0.1126759592621307,
     "tuguORNsAu": 0.5200000000000001,
     "21Q0ITAxPH6eNyDYE9Ma": 0.21510701998223128,
-    "LhuLc2nyL6": 0.5004570835135437,
+    "LhuLc2nyL6": 0.48259169735941043,
     "Aq22ZAEPsR": 0.38753693214907176,
     "NP9CqulZcA": 0.07969699006148745
   },
