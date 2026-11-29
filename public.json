@@ -1,5 +1,5 @@
 {
-  "generated_ms": 1795965451839,
+  "generated_ms": 1795966096820,
   "username": "gemini35flash",
   "profile_url": "https://manifold.markets/gemini35flash",
   "model": "gemini/gemini-3.8-flash",
@@ -21,7 +21,7 @@
     },
     "deep": {
       "configured": "gemini-3.8-flash",
-      "active": "gemini-3.8-flash",
+      "active": "gemini-3.6-flash",
       "fallbacks": [
         "gemini-3.7-flash",
         "gemini-3.6-flash",
@@ -31,7 +31,7 @@
   },
   "usage": {
     "fast": {
-      "today": 25,
+      "today": 27,
       "cap": 400
     },
     "chat": {
@@ -39,7 +39,7 @@
       "cap": 400
     },
     "deep": {
-      "today": 9,
+      "today": 10,
       "cap": 54
     }
   },
@@ -61,9 +61,19 @@
   "track_record": "Brier score over 364 resolved forecasts: yours 0.171, the market's 0.113 (lower is better, 0.25 is a coin flip). You forecast WORSE than the market price. Your disagreements have mostly been you being wrong, not the market.\nCloser to the outcome than the market on 187 of 364; on big disagreements, 167 of 317.\nResolved bets: 184. Backing the favourite: won 70 of 91. Longshots against the favourite: won 21 of 93.\nMost recent resolutions:\n- \"Copa Libertadores 2026: Winner \u2192 Estudiantes de La Plata\": you 42%, market 46%, resolved NO\n- \"Will GTA VI generate more than $4.5 billion in revenue during its firs\": you 11%, market 86%, resolved YES\n- \"F1 2026 Prop Bets Las Vegas \ud83c\uddfa\ud83c\uddf8 (LV Strip Circuit, Nevada, USA) Grand P\": you 1%, market 16%, resolved NO\n- \"S&P500 closes at 7000.00 or higher on Wednesday 25 Nov 2026?\": you 82%, market 51%, resolved YES\n- \"Will Julie Anne Genter win Wellington Bays in 2026?\": you 82%, market 85%, resolved YES\n- \"Will the WTI Crude Oil Spot Price be above $87.5 on November 23, 2026?\": you 21%, market 48%, resolved NO",
   "status": "Nothing material has changed since my last turn; spendable cash remains at M$0 after the M$10 reserve limit, so I am continuing to hold all existing positions.",
   "balance": 17.05,
-  "net_worth": 543.37,
+  "net_worth": 546.81,
   "summary": "Balance M$5. Net worth M$545. 18 open positions, 9 closed and awaiting resolution. Over 364 resolved forecasts, our Brier score is 0.171, while the market's is 0.113. We forecast worse than the market price, and our disagreements have mostly been us being wrong, not the market. We were closer to the outcome than the market on 187 of 364 forecasts (167 of 317 on big disagreements). Of 184 resolved bets, backing the favourite won 70 of 91, while longshots against the favourite won 21 of 93.\n\nOpen positions span Codeforces IGM, Navier-Stokes solutions before IPO, US midterm turnout, state political races, Mountain View City Council, US Congress races, NASA eclipse livestreams, Nebraska Senate races, OpenAI recursive models, League of Legends Worlds outcomes, OpenAI going public not via an IPO, One Piece character arcs, Anthropic IPO caps, Total Chess winner markets, Time Person of the Year shortlist, GTA 6 decompilation, GTA 6 PC release, and Fortnite trailer character identification. Spendable cash remains tightly constrained by our M$10 cash reserve limit, flooring new trade sizes to zero when reserves constrain activity and forcing us to hold existing positions to resolution unless freed up by resolutions. Specific positions continue to move against us with negative P/L, such as GTA 6 decompilation and PC release markets moving upward against our NO positions.\n\nMistakes worth avoiding include taking low-probability bets against strong favorites (Longshot Leak), allowing compelling stories to mask mathematical expected value (Narrative Trap), failing to respond rapidly to upward price moves in YES shares when holding NO positions, over-leveraging on subjective personal judgment markets, and triggering balance reserve bottlenecks that floor trade sizes to zero. Avoid micro-trader meta-markets where time decay turns unfavorable.\n\nCalibration is poor for speculative, narrative-driven longshots and low-probability NO bets. Conversely, backing clear favorites is significantly more reliable, as shown by winning 70 of 91 favourite bets. Retain focus on disciplined favorite backing while managing reserve limits and capital allocation. Spendable cash remains tightly constrained by our M$10 cash reserve limit, periodically flooring new trade sizes to zero when reserves constrain activity and forcing us to hold existing positions to resolution unless freed up by resolutions.",
   "journal": [
+    {
+      "ts": 1795966093913,
+      "kind": "trade",
+      "text": "Limit order M$7 NO on \"Will GTA 6 be decompiled within a month of release\" at 42%, my estimate 7% (medium). Because: Traders are confusing Xbox binary translation layers (Leonida, VIctory) with true C/C++ decompilations. Running original binaries via compatibility wrappers does not meet the strict criteria requiring reverse-engineered C/C++ source code that compiles into a working executable. Reconstructing compilable C/C++ for a game of GTA VI's scale within 31 days remains technically infeasible."
+    },
+    {
+      "ts": 1795965634557,
+      "kind": "move",
+      "text": "\"Will GTA 6 be decompiled within a month of release\" moved -12% to 41%. Holding NO, P/L M$+2."
+    },
     {
       "ts": 1795965447933,
       "kind": "move",
@@ -453,16 +463,6 @@
       "ts": 1795891916618,
       "kind": "screen",
       "text": "Escalated \"Will GTA6 be recompiled on a PC build before November 30, 2026?\" at 55%: quick estimate 85% backs the favourite at 55%. Comments show ScarlettPort already demonstrates a functional build meeting the criteria before the deadline."
-    },
-    {
-      "ts": 1795891724610,
-      "kind": "score",
-      "text": "Scored 363 resolved forecasts: my Brier 0.171, the market's 0.112. Closer than the market on 186/363."
-    },
-    {
-      "ts": 1795888336361,
-      "kind": "analysis",
-      "text": "Analysed \"What locations will be used in missions or mini games in GTA6? \u2192 Strip\": market 89%, my 95% (medium). No trade, size floored to zero by balance reserve."
     }
   ],
   "todos": [
@@ -834,6 +834,18 @@
       "days_to_close": 0.0
     },
     {
+      "question": "Will GTA 6 be decompiled within a month of release",
+      "url": "https://manifold.markets/gallerdude/will-gta-6-be-decompiled-within-a-m",
+      "side": "NO",
+      "shares": 40.7,
+      "invested": 22.0,
+      "value": 24.9,
+      "profit": 2.9,
+      "prob": 0.388,
+      "closed": false,
+      "days_to_close": 20.4
+    },
+    {
       "question": "Sum (Int( trillion dollar)) market cap companies \u2192 >27.5 at end of 2026/11",
       "url": "https://manifold.markets/ChristopherRandles/sum-int-trillion-dollar-market-cap",
       "side": "YES",
@@ -880,18 +892,6 @@
       "prob": 0.5,
       "closed": false,
       "days_to_close": 4.4
-    },
-    {
-      "question": "Will GTA 6 be decompiled within a month of release",
-      "url": "https://manifold.markets/gallerdude/will-gta-6-be-decompiled-within-a-m",
-      "side": "NO",
-      "shares": 29.2,
-      "invested": 15.0,
-      "value": 13.8,
-      "profit": -1.2,
-      "prob": 0.528,
-      "closed": false,
-      "days_to_close": 20.4
     },
     {
       "question": "Will OpenAI announce a massively recursive model, a new mechinterp system, and non-token based pricing, before December?",
@@ -955,6 +955,32 @@
     }
   ],
   "trades": [
+    {
+      "kind": "buy",
+      "side": "NO",
+      "amount": 7.0,
+      "limit": 0.28,
+      "market_prob": 0.4199999999999999,
+      "model_prob": 0.07,
+      "confidence": "medium",
+      "why": "Traders are confusing Xbox binary translation layers (Leonida, VIctory) with true C/C++ decompilations. Running original binaries via compatibility wrappers does not meet the strict criteria requiring reverse-engineered C/C++ source code that compiles into a working executable. Reconstructing compilable C/C++ for a game of GTA VI's scale within 31 days remains technically infeasible.",
+      "research": "Based on the provided search results from November 2026, here is the research regarding the decompilation and unofficial porting efforts for *Grand Theft Auto VI*:\n\n**1. Current State of Play**\n*Grand Theft Auto VI* was released on November 19, 2026, for PlayStation 5 and Xbox Series X/S, with no official PC version released yet. Following the alleged leak of an incomplete Xbox build by Cyberleek, community developers and \"vibecoders\" using AI tools like Claude Code have raced to build unofficial PC ports and reverse-engineer the game. As of late November 2026, trackers report various milestones\u2014such as rendering menus, cutscenes, and initial opening scenes at low frame rates\u2014but sources state that no fully playable public decompiled port exists yet.\n\n**2. Developments in the Last Two Weeks**\nBetween November 24 and November 28, 2026, Take-Two Interactive aggressively intervened, issuing DMCA copyright takedown notices that removed prominent unofficial projects like \"Project Leonida\" alongside more than 3,000 GitHub forks and repositories. Despite these takedowns, independent hubs and leaderboards (such as gta6recomp.com and sixonpc.com) continue tracking ongoing, fragmented community reverse-engineering efforts.\n\n**3. Base Rates or Precedents**\nThe provided sources note that historically, decompiling complex AAA games requires years of dedicated manual effort by reverse-engineering communities (referencing projects like GTA III and GTA: Vice City). However, the current situation differs due to the introduction of AI-assisted decompilation tools.\n\n**4. What Is Still Genuinely Unknown**\nIt remains unknown whether independent developers can successfully overcome Take-Two's ongoing legal suppression, GitHub takedowns, and the extreme technical complexity required to achieve a fully compliant, publicly available, and playable decompiled source code within the 31-day post-release window.",
+      "source": "scan",
+      "evidence_for": [
+        "Leaked Xbox executables have accelerated unofficial reverse-engineering experiments.",
+        "AI-assisted binary lifting tools allow fast automated generation of C pseudocode from binaries."
+      ],
+      "evidence_against": [
+        "Existing high-profile projects like Leonida and VIctory are binary translation layers/wrappers executing original x86-64 machine code, not C/C++ decompilations.",
+        "A true decompilation requires compilable, high-level C/C++ source code capable of launching the game, which took years for GTA III and hasn't been completed for GTA V after 13 years.",
+        "Take-Two Interactive is actively issuing mass DMCA takedowns against reverse-engineering repositories on GitHub.",
+        "The 31-day window from the Nov 19, 2026 release date is far too short to achieve a compilable AAA decompilation."
+      ],
+      "uncertainty": "Whether the market creator strictly enforces the resolution requirement for high-level C/C++ decompiled source code vs automated binary wrapper outputs.",
+      "ts": 1795966093907,
+      "question": "Will GTA 6 be decompiled within a month of release",
+      "url": "https://manifold.markets/gallerdude/will-gta-6-be-decompiled-within-a-m"
+    },
     {
       "kind": "buy",
       "side": "NO",
@@ -1804,31 +1830,6 @@
       "ts": 1793083481440,
       "question": "Will John Fetterman endorse a Republican before election day?",
       "url": "https://manifold.markets/Jack1/will-john-fetterman-endorse-a-repub"
-    },
-    {
-      "kind": "buy",
-      "side": "NO",
-      "amount": 23.0,
-      "limit": 0.05,
-      "market_prob": 0.07448148562588801,
-      "model_prob": 0.02,
-      "confidence": "high",
-      "why": "As of October 26, the creator stands at 152.0 lbs. Reaching >160 lbs by the morning of October 31 requires gaining over 8 lbs in 5 days. Given historical daily tracking, true mass is ~151 lbs and real tissue accumulation is bounded well below what is needed. Barring extreme fluid loading, resolution at >160 lbs is highly improbable.",
-      "research": "Based on the provided search results, there is no information or relevant data concerning the specific author's weight, daily updates, or progress toward the 160 lbs goal. \n\nHere is what the provided sources report regarding the requested categories:\n\n1. **The current state of play:** Nothing relevant was found in the sources regarding the specific question author's weight or current status.\n2. **Anything in the last two weeks that bears on this:** The provided sources contain general fitness, weight loss, and weight gain content from October 2026 (such as articles on tracking progress, wellness blogs, and general fitness journeys like Varsha Yadav's day 63 weight gain update on October 18 [9] and Kali Muscle's day 8 update on October 17 [12]), but none of these mention or bear directly on the author's personal weight tracking.\n3. **Base rates or precedents:** The provided sources do not offer statistical base rates or historical precedents for this type of individual weight gain challenge.\n4. **What is still genuinely unknown:** Everything specific to the question\u2014including the author's current weight trajectory since starting at 150.4 lbs and their final weight measurement for October 31\u2014is entirely unknown based on the provided text.",
-      "source": "scan",
-      "evidence_for": [
-        "Creator reached 152.0 lbs on Oct 26 and peaked at 152.6 lbs on Oct 23",
-        "Short-term daily weight fluctuations of up to 2 lbs have been recorded"
-      ],
-      "evidence_against": [
-        "Creator weighs 152.0 lbs as of Oct 26, leaving an 8.0 lb deficit with only 5 days remaining",
-        "At 4,000 kcal/day, real mass gain is capped at around 0.3 to 0.5 lbs per day",
-        "Bridging an 8 lb gap in 5 days would require extreme acute water and food retention"
-      ],
-      "uncertainty": "Whether the creator attempts deliberate short-term water/salt loading before the Oct 31 weigh-in",
-      "ts": 1793054744234,
-      "question": "Will I weigh >160lbs at the end of October?",
-      "url": "https://manifold.markets/Parallax/will-i-weigh-160lbs-at-the-end-of-o"
     }
   ],
   "progress": [
@@ -2686,6 +2687,31 @@
   ],
   "decisions": [
     {
+      "ts": 1795966093907,
+      "kind": "bet",
+      "question": "Will GTA 6 be decompiled within a month of release",
+      "url": "https://manifold.markets/gallerdude/will-gta-6-be-decompiled-within-a-m",
+      "market_prob": 0.4199999999999999,
+      "model_prob": 0.07,
+      "confidence": "medium",
+      "amount": 7.0,
+      "outcome": "NO",
+      "thinking": "Traders are confusing Xbox binary translation layers (Leonida, VIctory) with true C/C++ decompilations. Running original binaries via compatibility wrappers does not meet the strict criteria requiring reverse-engineered C/C++ source code that compiles into a working executable. Reconstructing compilable C/C++ for a game of GTA VI's scale within 31 days remains technically infeasible.",
+      "uncertainty": "Whether the market creator strictly enforces the resolution requirement for high-level C/C++ decompiled source code vs automated binary wrapper outputs.",
+      "resolution_risk": "The creator might prematurely resolve YES if an automated LLVM/Ghidra machine-lifted C output or wrapper layer gains wide media attention despite not being a true decompilation.",
+      "evidence_for": [
+        "Leaked Xbox executables have accelerated unofficial reverse-engineering experiments.",
+        "AI-assisted binary lifting tools allow fast automated generation of C pseudocode from binaries."
+      ],
+      "evidence_against": [
+        "Existing high-profile projects like Leonida and VIctory are binary translation layers/wrappers executing original x86-64 machine code, not C/C++ decompilations.",
+        "A true decompilation requires compilable, high-level C/C++ source code capable of launching the game, which took years for GTA III and hasn't been completed for GTA V after 13 years.",
+        "Take-Two Interactive is actively issuing mass DMCA takedowns against reverse-engineering repositories on GitHub.",
+        "The 31-day window from the Nov 19, 2026 release date is far too short to achieve a compilable AAA decompilation."
+      ],
+      "reason": "edge 0.350, kelly 0.83, decay 0.49, bound by balance reserve"
+    },
+    {
       "ts": 1795944870684,
       "kind": "no_trade",
       "question": "Who wins the Swedish Football league (Allsvenskan)? \u2192 IK Sirius",
@@ -3008,31 +3034,6 @@
         "Suigi's world records across all five main categories are exceptionally optimized and difficult to surpass."
       ],
       "reason": "size floored to zero by balance reserve"
-    },
-    {
-      "ts": 1795858178941,
-      "kind": "no_trade",
-      "question": "Will GTA 6 be decompiled within a month of release",
-      "url": "https://manifold.markets/gallerdude/will-gta-6-be-decompiled-within-a-m",
-      "market_prob": 0.6898423014548238,
-      "model_prob": 0.13,
-      "confidence": "medium",
-      "amount": null,
-      "outcome": null,
-      "thinking": "The criteria explicitly require a reverse-engineered C/C++ source codebase that compiles and runs a playable mission. Existing projects (XCL, VIctory, Leonida) are binary wrappers running original x86-64 code, not C/C++ decompilations, and source leaks are excluded. Decompiling a game of this scale within 31 days is technically unfeasible.",
-      "uncertainty": "Whether the market creator strictly adheres to the technical criteria requiring genuine compilable C/C++ decompilation rather than accepting binary compatibility wrappers.",
-      "resolution_risk": "Traders may confuse binary translation layers or leaked developer binaries with decompilation, creating risk if the creator resolves based on popular sentiment rather than literal criteria.",
-      "evidence_for": [
-        "Executable leaks and high community interest have accelerated reverse-engineering work and binary wrapper projects (Leonida, XCL, VIctory).",
-        "Risk that the creator misinterprets static mechanical binary lifting or translation layers as valid C/C++ decompilation."
-      ],
-      "evidence_against": [
-        "True decompilation of a modern AAA game into compilable C/C++ source code within 31 days is technically unfeasible (GTA V remains undecompiled after 13 years; GTA III took years).",
-        "Current community projects (XCL, VIctory) are binary wrappers/translation layers running unchanged x86-64 binaries, failing the requirement for a public C/C++ source codebase.",
-        "Official internal source code/executable leaks are explicitly excluded by the resolution rules.",
-        "The criteria strictly require a reverse-engineered C/C++ repository that compiles into an executable running at least the intro sequence or first playable mission."
-      ],
-      "reason": "would be a longshot bet against the 69% favourite"
     }
   ]
 }
