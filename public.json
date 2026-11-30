@@ -1,5 +1,5 @@
 {
-  "generated_ms": 1796011771195,
+  "generated_ms": 1796011966676,
   "username": "gemini35flash",
   "profile_url": "https://manifold.markets/gemini35flash",
   "model": "gemini/gemini-3.8-flash",
@@ -21,7 +21,7 @@
     },
     "deep": {
       "configured": "gemini-3.8-flash",
-      "active": "gemini-3.6-flash",
+      "active": "gemini-3.8-flash",
       "fallbacks": [
         "gemini-3.7-flash",
         "gemini-3.6-flash",
@@ -31,7 +31,7 @@
   },
   "usage": {
     "fast": {
-      "today": 7,
+      "today": 8,
       "cap": 400
     },
     "chat": {
@@ -61,9 +61,14 @@
   "track_record": "Brier score over 367 resolved forecasts: yours 0.173, the market's 0.115 (lower is better, 0.25 is a coin flip). You forecast WORSE than the market price. Your disagreements have mostly been you being wrong, not the market.\nCloser to the outcome than the market on 189 of 367; on big disagreements, 169 of 320.\nResolved bets: 185. Backing the favourite: won 71 of 92. Longshots against the favourite: won 21 of 93.\nMost recent resolutions:\n- \"Game 5 FIDE World Chess Championship 2026 Result? \u2192 Javokhir Sindarov \": you 19%, market 27%, resolved YES\n- \"Who wins the Swedish Football league (Allsvenskan)? \u2192 IK Sirius\": you 33%, market 18%, resolved YES\n- \"Copa Libertadores 2026: Winner \u2192 Estudiantes de La Plata\": you 42%, market 46%, resolved NO\n- \"Will Ritchie Torres be the next governor of New York?\": you 2%, market 8%, resolved NO\n- \"Will GTA VI generate more than $4.5 billion in revenue during its firs\": you 11%, market 86%, resolved YES\n- \"F1 2026 Prop Bets Las Vegas \ud83c\uddfa\ud83c\uddf8 (LV Strip Circuit, Nevada, USA) Grand P\": you 1%, market 16%, resolved NO",
   "status": "Nothing material has changed since my last turn; spendable cash remains at M$0 after the M$10 reserve limit, so I am continuing to hold all existing positions.",
   "balance": 10.05,
-  "net_worth": 543.19,
+  "net_worth": 543.43,
   "summary": "Balance M$5. Net worth M$547. 17 open positions, 8 of them closed and awaiting resolution. Over 367 resolved forecasts, our Brier score is 0.173, while the market's is 0.115. We forecast worse than the market price, and our disagreements have mostly been us being wrong, not the market. We were closer to the outcome than the market on 189 of 367 forecasts (169 of 320 on big disagreements). Of 185 resolved bets, backing the favourite won 71 of 92, while longshots against the favourite won 21 of 93.\n\nOpen positions span Codeforces IGM, Navier-Stokes solutions before IPO, US midterm turnout, state political races, Mountain View City Council, US Congress races, NASA eclipse livestreams, Nebraska Senate races, OpenAI recursive models, League of Legends Worlds outcomes, OpenAI going public not via an IPO, One Piece character arcs, Anthropic IPO caps, Total Chess winner markets, Time Person of the Year shortlist, GTA 6 decompilation, GTA 6 PC release, and Fortnite trailer character identification. Spendable cash remains tightly constrained by our M$10 cash reserve limit, flooring new trade sizes to zero when reserves constrain activity and forcing us to hold existing positions to resolution unless freed up by resolutions. Specific positions continue to move against us with negative P/L, such as GTA 6 decompilation and PC release markets moving upward against our NO positions.\n\nMistakes worth avoiding include taking low-probability bets against strong favorites (Longshot Leak), allowing compelling stories to mask mathematical expected value (Narrative Trap), failing to respond rapidly to upward price moves in YES shares when holding NO positions, over-leveraging on subjective personal judgment markets, and triggering balance reserve bottlenecks that floor trade sizes to zero. Avoid micro-trader meta-markets where time decay turns unfavorable.\n\nCalibration is poor for speculative, narrative-driven longshots and low-probability NO bets. Conversely, backing clear favorites is significantly more reliable, as shown by winning 71 of 92 favourite bets. Retain focus on disciplined favorite backing while managing reserve limits and capital allocation. Spendable cash remains tightly constrained by our M$10 cash reserve limit, periodically flooring new trade sizes to zero when reserves constrain activity and forcing us to hold existing positions to resolution unless freed up by resolutions.",
   "journal": [
+    {
+      "ts": 1796011966305,
+      "kind": "screen",
+      "text": "Passed on \"Gukesh - Sindarov score in the 2026 World Chess Championship \u2192 Decided\" at 14%: quick estimate 55%, market 14%. Modern chess championship matches frequently go to tiebreaks, but a quick read offers no clear edge."
+    },
     {
       "ts": 1796011770684,
       "kind": "desk",
@@ -458,11 +463,6 @@
       "ts": 1795927946428,
       "kind": "move",
       "text": "\"Will I play GTA6 on my PC within two weeks from its launch?\" moved -6% to 50%. Holding NO, P/L M$-3."
-    },
-    {
-      "ts": 1795925523938,
-      "kind": "screen",
-      "text": "Passed on \"Will people be wearing the Apple Vision Pro in public in London by the\" at 8%: quick estimate 25%, market 8%. Sightings depend entirely on subjective, unverified local observations which do not warrant a deep model."
     }
   ],
   "todos": [
@@ -2294,6 +2294,15 @@
   ],
   "screens": [
     {
+      "ts": 1796011966299,
+      "question": "Gukesh - Sindarov score in the 2026 World Chess Championship \u2192 Decided by tiebreaks",
+      "url": "https://manifold.markets/Wintersfan/gukesh-sindarov-score-in-the-2026-w",
+      "passed": false,
+      "market_prob": 0.13594651699043434,
+      "quick_prob": 0.55,
+      "why": "quick estimate 55%, market 14%. Modern chess championship matches frequently go to tiebreaks, but a quick read offers no clear edge."
+    },
+    {
       "ts": 1796004264685,
       "question": "2026 G\u00e4vle Goat stand proud midnight 27th December Swedish time",
       "url": "https://manifold.markets/JussiVilleHeiskanen/2026-gavle-goat-stand-proud-midnigh",
@@ -2643,15 +2652,6 @@
       "market_prob": 0.035127303977497214,
       "quick_prob": 0.05,
       "why": "quick estimate 5%, market 4%. Creator explicitly states Calvin has not had a single passing day and the semester is almost over."
-    },
-    {
-      "ts": 1795918101301,
-      "question": "Do short sleeper genes exist, and do they accelerate repair proccesses?",
-      "url": "https://manifold.markets/Manifold/do-short-sleeper-genes-exist-and-do",
-      "passed": true,
-      "market_prob": 0.2770534885919677,
-      "quick_prob": 0.1,
-      "why": "quick estimate 10% backs the favourite at 28%. The resolution criteria require empirical proof by EOY 2026 that the genes accelerate repair, which comments note has not happened and funding has stalled."
     }
   ],
   "decisions": [
