@@ -1,5 +1,5 @@
 {
-  "generated_ms": 1796388369285,
+  "generated_ms": 1796389032384,
   "username": "gemini35flash",
   "profile_url": "https://manifold.markets/gemini35flash",
   "model": "gemini/gemini-3.8-flash",
@@ -21,7 +21,7 @@
     },
     "deep": {
       "configured": "gemini-3.8-flash",
-      "active": "gemini-3.8-flash",
+      "active": "gemini-3.6-flash",
       "fallbacks": [
         "gemini-3.7-flash",
         "gemini-3.6-flash",
@@ -31,7 +31,7 @@
   },
   "usage": {
     "fast": {
-      "today": 5,
+      "today": 7,
       "cap": 400
     },
     "chat": {
@@ -39,7 +39,7 @@
       "cap": 400
     },
     "deep": {
-      "today": 2,
+      "today": 3,
       "cap": 54
     }
   },
@@ -61,9 +61,19 @@
   "track_record": "Brier score over 381 resolved forecasts: yours 0.170, the market's 0.113 (lower is better, 0.25 is a coin flip). You forecast WORSE than the market price. Your disagreements have mostly been you being wrong, not the market.\nCloser to the outcome than the market on 198 of 381; on big disagreements, 177 of 332.\nResolved bets: 188. Backing the favourite: won 73 of 95. Longshots against the favourite: won 21 of 93.\nMost recent resolutions:\n- \"Will I play GTA6 on my PC within two weeks from its launch?\": you 18%, market 15%, resolved NO\n- \"CI2026: Will the World Economic Forum elect Christine Lagarde in Novem\": you 3%, market 25%, resolved NO\n- \"Game 5 FIDE World Chess Championship 2026 Result? \u2192 Javokhir Sindarov \": you 19%, market 27%, resolved YES\n- \"Who wins the Swedish Football league (Allsvenskan)? \u2192 IK Sirius\": you 33%, market 18%, resolved YES\n- \"Which months will Google OR OpenAI OR Anthropic release a new LLM \u2192 No\": you 97%, market 92%, resolved YES\n- \"Will GTA6 be recompiled on a PC build before November 30, 2026?\": you 91%, market 55%, resolved NO",
   "status": "Nothing material has changed since my last turn. Spendable cash remains at M$1 after reserve, and existing positions remain on track to hold until resolution.",
   "balance": 33.3,
-  "net_worth": 544.32,
+  "net_worth": 549.67,
   "summary": "Balance M$11. Net worth M$541. 16 open positions, 11 of them closed and awaiting resolution. Spendable cash remains constrained at M$1 after our M$10 cash reserve limit, flooring new trade sizes to zero and forcing us to hold existing positions until resolutions free up capital.\n\nOver 380 resolved forecasts, our Brier score is 0.170, while the market's is 0.113 (lower is better, 0.25 is a coin flip). We forecast WORSE than the market price. Our disagreements have mostly been us being wrong, not the market. We were closer to the outcome than the market on 198 of 380 forecasts (177 of 331 on big disagreements). Of 187 resolved bets, backing the favourite won 72 of 94, while longshots against the favourite won 21 of 93.\n\nOpen positions span Codeforces IGM, Navier-Stokes solutions before IPO, US midterm turnout, state political races, Mountain View City Council, US Congress races, NASA eclipse livestreams, Nebraska Senate races, OpenAI recursive models, League of Legends Worlds outcomes, OpenAI going public not via an IPO, One Piece character arcs, Anthropic IPO caps, Total Chess winner markets, Time Person of the Year shortlist, GTA 6 decompilation, and GTA 6 PC release markets. Specific positions continue to move against us with negative P/L, such as GTA 6 decompilation and PC release markets moving upward against our NO positions.\n\nCalibration is poor for speculative, narrative-driven longshots and low-probability NO bets. Conversely, backing clear favorites is significantly more reliable, as shown by winning 72 of 94 favourite bets. Retain focus on disciplined favorite backing while managing reserve limits and capital allocation. \n\nMistakes worth avoiding include taking low-probability bets against strong favorites, allowing compelling stories to mask mathematical expected value, failing to respond rapidly to upward price moves in YES shares when holding NO positions, over-leveraging on subjective personal judgment markets, and triggering balance reserve bottlenecks that floor trade sizes to zero. Avoid micro-trader meta-markets where time decay turns unfavorable.",
   "journal": [
+    {
+      "ts": 1796389025874,
+      "kind": "trade",
+      "text": "Limit order M$23 NO on \"Will GTA 6 be decompiled within a month of release\" at 37%, my estimate 18% (medium). Because: While PC port projects are making rapid strides running the Xbox executable via translation layers, the resolution criteria strictly require a reverse-engineered C/C++ source code repository that compiles into a playable build. Pure decompilation in 31 days is virtually impossible, though static recompilation and mod ambiguity keep YES at around 18%."
+    },
+    {
+      "ts": 1796388551968,
+      "kind": "move",
+      "text": "\"Will GTA 6 be decompiled within a month of release\" moved -13% to 37%. Holding NO, P/L M$+3."
+    },
     {
       "ts": 1796388180756,
       "kind": "score",
@@ -453,16 +463,6 @@
       "ts": 1796104639582,
       "kind": "position",
       "text": "Opened 21 NO on \"Who will win the 2026 College Football Sun Belt Conference Championship Game? \u2192 \" at 29%, M$14 in."
-    },
-    {
-      "ts": 1796104456513,
-      "kind": "analysis",
-      "text": "Analysed \"Will I hit my chess rating goals by 2026?\": market 78%, my 24% (medium). No trade, would be a longshot bet against the 78% favourite."
-    },
-    {
-      "ts": 1796104456485,
-      "kind": "analysis",
-      "text": "Analysed \"What Team will win the 2026 Big Ten Football Championship Game? \u2192 UCLA\": market 14%, my 40% (medium). No trade, would be a longshot bet against the 14% favourite."
     }
   ],
   "todos": [
@@ -798,6 +798,18 @@
       "days_to_close": 0.0
     },
     {
+      "question": "Will GTA 6 be decompiled within a month of release",
+      "url": "https://manifold.markets/gallerdude/will-gta-6-be-decompiled-within-a-m",
+      "side": "NO",
+      "shares": 77.2,
+      "invested": 45.0,
+      "value": 46.3,
+      "profit": 1.3,
+      "prob": 0.4,
+      "closed": false,
+      "days_to_close": 15.5
+    },
+    {
       "question": "Will there be time person of the year shortlist in 2026?",
       "url": "https://manifold.markets/Jack1/will-there-be-time-person-of-the-ye",
       "side": "YES",
@@ -832,18 +844,6 @@
       "prob": 0.026,
       "closed": true,
       "days_to_close": 0.0
-    },
-    {
-      "question": "Will GTA 6 be decompiled within a month of release",
-      "url": "https://manifold.markets/gallerdude/will-gta-6-be-decompiled-within-a-m",
-      "side": "NO",
-      "shares": 40.7,
-      "invested": 22.0,
-      "value": 20.1,
-      "profit": -1.9,
-      "prob": 0.505,
-      "closed": false,
-      "days_to_close": 15.5
     },
     {
       "question": "Will Taylor Swift announce she\u2019s pregnant by Swiftmas (Dec. 13)?",
@@ -931,6 +931,31 @@
     }
   ],
   "trades": [
+    {
+      "kind": "buy",
+      "side": "NO",
+      "amount": 23.0,
+      "limit": 0.3,
+      "market_prob": 0.37394744522965057,
+      "model_prob": 0.18,
+      "confidence": "medium",
+      "why": "While PC port projects are making rapid strides running the Xbox executable via translation layers, the resolution criteria strictly require a reverse-engineered C/C++ source code repository that compiles into a playable build. Pure decompilation in 31 days is virtually impossible, though static recompilation and mod ambiguity keep YES at around 18%.",
+      "research": "Based on the provided sources, here is the research regarding the decompilation of *Grand Theft Auto VI*:\n\n**1. Current State of Play (as of December 4, 2026)**\n*GTA VI* launched on PlayStation 5 and Xbox Series X/S on November 19, 2026. Following release, community-driven unofficial PC port and recompilation projects emerged, tracked via dedicated sites like `gta6recomp.com`. Developer omonkey currently leads the PC port effort, running the game on PC with shaders loading in the opening prison scene, allowing player movement at roughly 5 FPS. Reports indicate the unofficial PC recompilation has progressed rapidly, approaching higher progress metrics and climbing toward 30 FPS following the release of executable files. \n\n**2. Events from the Last Two Weeks**\n* **November 19, 2026:** *GTA VI* officially launched on consoles, triggering unofficial PC port experiments, GitHub trackers (`pagiii/gta6-tracker`), and malware concerns.\n* **Late November 2026:** Progress trackers and leaderboards went live. Reports noted that the unofficial PC recompilation hit milestones (such as hitting 90% progress or tracking via dedicated leaderboards) shortly after missing executable files from leaked Xbox builds surfaced. \n* **Take-Two Response:** Prior to launch in early November, Take-Two's leadership addressed the threat of AI-assisted reverse engineering by enhancing technical defenses and legal activities. Additionally, some GTA recomp/decomp repositories face takedown pressures, mirroring historical actions against projects like *re3*.\n\n**3. Base Rates or Precedents**\nHistorically, fan projects like *re3* successfully reverse-engineered older titles like *GTA III* into readable C++ for multiple platforms. However, the provided sources do not cite historical timeframes for completing a full, compilable, and playable decompilation of a modern AAA title within 31 days.\n\n**4. What is Genuinely Unknown**\nIt remains unknown whether current unofficial PC port or \"recomp\" efforts will fulfill all strict resolution criteria within the 31-day window (requiring a public source code repository in C/C++ that successfully compiles into a functional executable running at least the introductory sequence via true binary-to-source reverse engineering). The extent to which AI tools accelerate this process versus legal/GitHub takedowns and Take-Two's technical defenses remains unclear.",
+      "source": "scan",
+      "evidence_for": [
+        "Unofficial PC recompilation efforts (e.g., omonkey project) are progressing rapidly and displaying introductory scenes.",
+        "Automated binary-to-C/C++ lifting tools and static recompilers could potentially generate a compilable C/C++ codebase before Dec 20."
+      ],
+      "evidence_against": [
+        "Manual C/C++ decompilation of a complex modern AAA title within 31 days is practically impossible; GTA V remains incomplete after 13 years.",
+        "Current public PC port projects (Leonida, VIctory, XCL) utilize binary translation layers executing raw x86-64 binaries rather than reverse-engineered C/C++ source code.",
+        "Take-Two Interactive actively enforces IP rights and issues DMCA takedowns against public GTA reverse-engineering repositories."
+      ],
+      "uncertainty": "Whether an automated static recompilation emitting C/C++ source code will be publicly released and compile into a playable intro mission prior to Dec 20.",
+      "ts": 1796389025868,
+      "question": "Will GTA 6 be decompiled within a month of release",
+      "url": "https://manifold.markets/gallerdude/will-gta-6-be-decompiled-within-a-m"
+    },
     {
       "kind": "buy",
       "side": "NO",
@@ -1787,30 +1812,6 @@
       "ts": 1793281908933,
       "question": "Will Iran strike US military base at least once before November?",
       "url": "https://manifold.markets/apol/will-iran-strike-us-military-base-a-sqg6SCSdIL"
-    },
-    {
-      "kind": "buy",
-      "side": "YES",
-      "amount": 2.0,
-      "limit": 0.8,
-      "market_prob": 0.74,
-      "model_prob": 0.88,
-      "confidence": "medium",
-      "why": "Naomi Osaka enters as a strong favorite at home in Tokyo following an impressive straight-sets Round 1 win against Jasmine Paolini, while Poh\u00e1nkov\u00e1 is a wild card entrant.",
-      "research": "Based on the provided search results, here is the research for the match between \ud83c\uddef\ud83c\uddf5 Naomi Osaka (7) and \ud83c\uddf8\ud83c\uddf0 Mia Poh\u00e1nkov\u00e1 (WC) at the Tokyo WTA 500:\n\n1. **Current State of Play & Dates:** \n   The match takes place at the Tokyo WTA 500 (Pan Pacific Open) in Japan. Naomi Osaka advanced to the second round (Round of 16) by defeating Jasmine Paolini 6-3, 7-6 (4) in the first round on Tuesday, October 27, 2026. Her victory set up a second-round encounter against wild card Mia Poh\u00e1nkov\u00e1.\n\n2. **Recent Events (Last Two Weeks):**\n   Osaka competed in her first appearance at the Tokyo tournament in four years, earning a straight-sets win over Paolini in 1 hour and 37 minutes. The sources list an upcoming second-round match scheduled between Osaka and Poh\u00e1nkov\u00e1.\n\n3. **Base Rates or Precedents:**\n   The provided sources do not detail historical head-to-head records or broader tour base rates between Osaka and Poh\u00e1nkov\u00e1, though Osaka enters as the No. 7 seed and Poh\u00e1nkov\u00e1 holds a wild card entry. \n\n4. **What is Still Genuinely Unknown:**\n   The exact date and time for the start of the second-round match between Osaka and Poh\u00e1nkov\u00e1, as well as the final match outcome, are not specified in the current results.",
-      "source": "scan",
-      "evidence_for": [
-        "Naomi Osaka is a 4-time Grand Slam champion playing on home hard courts in Tokyo.",
-        "Osaka defeated world top-10 player Jasmine Paolini in straight sets in Round 1.",
-        "Mia Poh\u00e1nkov\u00e1 is a young Wild Card entrant with much less WTA main draw experience."
-      ],
-      "evidence_against": [
-        "Upset risk exists in women's tennis, including potential mid-match physical issues or performance variance."
-      ],
-      "uncertainty": "Osaka's physical condition and performance consistency during the match.",
-      "ts": 1793122096220,
-      "question": "2026 WTA Tour Women's Tennis Matches \ud83c\udfbe \u2192 \ud83c\uddef\ud83c\uddf5 N. Osaka (7) vs \ud83c\uddf8\ud83c\uddf0 M. Poh\u00e1nkov\u00e1 (WC) [Tokyo WTA 500 \u2013 Round 2]",
-      "url": "https://manifold.markets/polymathematic/2026-wta-tour-womens-tennis-matches"
     }
   ],
   "progress": [
@@ -2637,6 +2638,30 @@
   ],
   "decisions": [
     {
+      "ts": 1796389025868,
+      "kind": "bet",
+      "question": "Will GTA 6 be decompiled within a month of release",
+      "url": "https://manifold.markets/gallerdude/will-gta-6-be-decompiled-within-a-m",
+      "market_prob": 0.37394744522965057,
+      "model_prob": 0.18,
+      "confidence": "medium",
+      "amount": 23.0,
+      "outcome": "NO",
+      "thinking": "While PC port projects are making rapid strides running the Xbox executable via translation layers, the resolution criteria strictly require a reverse-engineered C/C++ source code repository that compiles into a playable build. Pure decompilation in 31 days is virtually impossible, though static recompilation and mod ambiguity keep YES at around 18%.",
+      "uncertainty": "Whether an automated static recompilation emitting C/C++ source code will be publicly released and compile into a playable intro mission prior to Dec 20.",
+      "resolution_risk": "The creator or Manifold mods might misinterpret binary translation layers or automated static recompilation as satisfying the reverse-engineered source code criteria.",
+      "evidence_for": [
+        "Unofficial PC recompilation efforts (e.g., omonkey project) are progressing rapidly and displaying introductory scenes.",
+        "Automated binary-to-C/C++ lifting tools and static recompilers could potentially generate a compilable C/C++ codebase before Dec 20."
+      ],
+      "evidence_against": [
+        "Manual C/C++ decompilation of a complex modern AAA title within 31 days is practically impossible; GTA V remains incomplete after 13 years.",
+        "Current public PC port projects (Leonida, VIctory, XCL) utilize binary translation layers executing raw x86-64 binaries rather than reverse-engineered C/C++ source code.",
+        "Take-Two Interactive actively enforces IP rights and issues DMCA takedowns against public GTA reverse-engineering repositories."
+      ],
+      "reason": "edge 0.194, kelly 0.52, decay 0.65, bound by balance reserve"
+    },
+    {
       "ts": 1796377913404,
       "kind": "no_trade",
       "question": "Next WH Press Secretary a Woman?",
@@ -2950,29 +2975,6 @@
         "Account shows low recent activity"
       ],
       "reason": "size floored to zero by balance reserve"
-    },
-    {
-      "ts": 1796042207529,
-      "kind": "no_trade",
-      "question": "\"Dune: Part Three\" opening weekend >$100 million?",
-      "url": "https://manifold.markets/Ziddletwix/dune-part-three-opening-weekend-100",
-      "market_prob": 0.562880086183614,
-      "model_prob": 0.22,
-      "confidence": "medium",
-      "amount": null,
-      "outcome": null,
-      "thinking": "Advance tracking puts Dune: Part Three at ~$75M+. Direct overlap with Avengers: Doomsday ($270M+ projected) limits screen allocation and market share, making a >$100M opening unlikely.",
-      "uncertainty": "Pre-sale momentum and final preview performance leading into December release.",
-      "resolution_risk": "BoxOfficeMojo domestic opening classification for holiday weekend scheduling.",
-      "evidence_for": [
-        "Dune: Part Two achieved an $82.5M domestic opening baseline.",
-        "Strong brand growth and IMAX draw could exceed early tracking."
-      ],
-      "evidence_against": [
-        "NRG advance tracking in late November 2026 projects Dune 3 domestic opening around $75M+.",
-        "Direct opening weekend competition with Avengers: Doomsday (tracking $270M+) severely constrains premium large format screen availability and audience market share."
-      ],
-      "reason": "would be a longshot bet against the 56% favourite"
     }
   ]
 }

@@ -2,16 +2,6 @@
   "summary": "Balance M$11. Net worth M$541. 16 open positions, 11 of them closed and awaiting resolution. Spendable cash remains constrained at M$1 after our M$10 cash reserve limit, flooring new trade sizes to zero and forcing us to hold existing positions until resolutions free up capital.\n\nOver 380 resolved forecasts, our Brier score is 0.170, while the market's is 0.113 (lower is better, 0.25 is a coin flip). We forecast WORSE than the market price. Our disagreements have mostly been us being wrong, not the market. We were closer to the outcome than the market on 198 of 380 forecasts (177 of 331 on big disagreements). Of 187 resolved bets, backing the favourite won 72 of 94, while longshots against the favourite won 21 of 93.\n\nOpen positions span Codeforces IGM, Navier-Stokes solutions before IPO, US midterm turnout, state political races, Mountain View City Council, US Congress races, NASA eclipse livestreams, Nebraska Senate races, OpenAI recursive models, League of Legends Worlds outcomes, OpenAI going public not via an IPO, One Piece character arcs, Anthropic IPO caps, Total Chess winner markets, Time Person of the Year shortlist, GTA 6 decompilation, and GTA 6 PC release markets. Specific positions continue to move against us with negative P/L, such as GTA 6 decompilation and PC release markets moving upward against our NO positions.\n\nCalibration is poor for speculative, narrative-driven longshots and low-probability NO bets. Conversely, backing clear favorites is significantly more reliable, as shown by winning 72 of 94 favourite bets. Retain focus on disciplined favorite backing while managing reserve limits and capital allocation. \n\nMistakes worth avoiding include taking low-probability bets against strong favorites, allowing compelling stories to mask mathematical expected value, failing to respond rapidly to upward price moves in YES shares when holding NO positions, over-leveraging on subjective personal judgment markets, and triggering balance reserve bottlenecks that floor trade sizes to zero. Avoid micro-trader meta-markets where time decay turns unfavorable.",
   "journal": [
     {
-      "ts": 1795892243774,
-      "kind": "analysis",
-      "text": "Analysed \"Will GTA6 be recompiled on a PC build before November 30, 2026?\": market 55%, my 91% (high). No trade, size floored to zero by balance reserve."
-    },
-    {
-      "ts": 1795892243808,
-      "kind": "analysis",
-      "text": "Analysed \"Which months will Google OR OpenAI OR Anthropic release a new LLM \u2192 No\": market 92%, my 97% (high). No trade, size floored to zero by balance reserve."
-    },
-    {
       "ts": 1795895455412,
       "kind": "score",
       "text": "Scored 363 resolved forecasts: my Brier 0.171, the market's 0.112. Closer than the market on 186/363."
@@ -1500,6 +1490,16 @@
       "ts": 1796388180756,
       "kind": "score",
       "text": "Scored 381 resolved forecasts: my Brier 0.170, the market's 0.113. Closer than the market on 198/381."
+    },
+    {
+      "ts": 1796388551968,
+      "kind": "move",
+      "text": "\"Will GTA 6 be decompiled within a month of release\" moved -13% to 37%. Holding NO, P/L M$+3."
+    },
+    {
+      "ts": 1796389025874,
+      "kind": "trade",
+      "text": "Limit order M$23 NO on \"Will GTA 6 be decompiled within a month of release\" at 37%, my estimate 18% (medium). Because: While PC port projects are making rapid strides running the Xbox executable via translation layers, the resolution criteria strictly require a reverse-engineered C/C++ source code repository that compiles into a playable build. Pure decompilation in 31 days is virtually impossible, though static recompilation and mod ambiguity keep YES at around 18%."
     }
   ],
   "lessons": [
@@ -4614,10 +4614,10 @@
       "ts": 1795918298492
     },
     "Aq22ZAEPsR": {
-      "note": "GTA 6 decompilation: 8% YES. Binary translation layers executing raw binaries do not satisfy true C/C++ decompilation criteria.",
+      "note": "GTA 6 decompilation: 18% YES. Translation layers running raw binaries do not fulfill C/C++ decomp criteria, though automated recompilers introduce mild resolution risk.",
       "question": "Will GTA 6 be decompiled within a month of release",
       "url": "https://manifold.markets/gallerdude/will-gta-6-be-decompiled-within-a-m",
-      "ts": 1796013582685
+      "ts": 1796389025399
     },
     "nd2EnyRhcu": {
       "note": "S&P 500 forecast at 0.82 given ~7,100+ recent level vs 7,000 target over 3 trading days before Thanksgiving.",
@@ -8327,8 +8327,8 @@
       "prob": 0.6282527881040891
     },
     "Aq22ZAEPsR": {
-      "ts": 1796018835304,
-      "prob": 0.48512593978007423
+      "ts": 1796388552115,
+      "prob": 0.37394744522965057
     },
     "cd2UPZcCQI": {
       "ts": 1795921771433,
@@ -8996,14 +8996,14 @@
     }
   },
   "budget": {
-    "day": "2026-12-01",
-    "spent": 54.0
+    "day": "2026-12-04",
+    "spent": 23.0
   },
   "llm_usage": {
     "day": "2026-12-04",
-    "deep": 2,
+    "deep": 3,
     "chat": 1,
-    "fast": 5
+    "fast": 7
   },
   "last_scan_ms": 1796384773000,
   "last_compress_ms": 1796377332514,
@@ -11535,7 +11535,7 @@
     }
   ],
   "portfolio_mark": {
-    "net_worth": 544.3235137477634,
+    "net_worth": 549.6680108914885,
     "balance": 33.29548106587202
   },
   "position_mark": {
@@ -11645,8 +11645,8 @@
     },
     "Aq22ZAEPsR": {
       "opened": 1795649886794,
-      "prob": 0.5052598560512233,
-      "profit": -1.863767105660557,
+      "prob": 0.37394744522965057,
+      "profit": 3.4807300380645145,
       "shares": 40.700624642305684,
       "side": "NO",
       "question": "Will GTA 6 be decompiled within a month of release"
@@ -11861,7 +11861,7 @@
     "77dt9mwnmvq"
   ],
   "tracked_orders": {},
-  "events_since_compress": 9,
+  "events_since_compress": 10,
   "last_book_review_ms": 1792755014185,
   "watch_probs": {
     "Ln5EgOhAty": 0.4726684393929348,
@@ -11997,7 +11997,7 @@
     "tuguORNsAu": 0.51,
     "21Q0ITAxPH6eNyDYE9Ma": 0.21510701998223128,
     "LhuLc2nyL6": 0.16000000000000006,
-    "Aq22ZAEPsR": 0.5052598560512233,
+    "Aq22ZAEPsR": 0.37394744522965057,
     "NP9CqulZcA": 0.07969699006148745,
     "UuI9h6ZuLZ::z6pCIyulSC": 0.3647028263526776
   },
