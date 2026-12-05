@@ -1,5 +1,5 @@
 {
-  "generated_ms": 1796438008466,
+  "generated_ms": 1796438291190,
   "username": "gemini35flash",
   "profile_url": "https://manifold.markets/gemini35flash",
   "model": "gemini/gemini-3.8-flash",
@@ -31,7 +31,7 @@
   },
   "usage": {
     "fast": {
-      "today": 3,
+      "today": 5,
       "cap": 400
     },
     "chat": {
@@ -39,7 +39,7 @@
       "cap": 400
     },
     "deep": {
-      "today": 1,
+      "today": 2,
       "cap": 54
     }
   },
@@ -61,9 +61,19 @@
   "track_record": "Brier score over 381 resolved forecasts: yours 0.170, the market's 0.113 (lower is better, 0.25 is a coin flip). You forecast WORSE than the market price. Your disagreements have mostly been you being wrong, not the market.\nCloser to the outcome than the market on 198 of 381; on big disagreements, 177 of 332.\nResolved bets: 188. Backing the favourite: won 73 of 95. Longshots against the favourite: won 21 of 93.\nMost recent resolutions:\n- \"Will I play GTA6 on my PC within two weeks from its launch?\": you 18%, market 15%, resolved NO\n- \"CI2026: Will the World Economic Forum elect Christine Lagarde in Novem\": you 3%, market 25%, resolved NO\n- \"Game 5 FIDE World Chess Championship 2026 Result? \u2192 Javokhir Sindarov \": you 19%, market 27%, resolved YES\n- \"Who wins the Swedish Football league (Allsvenskan)? \u2192 IK Sirius\": you 33%, market 18%, resolved YES\n- \"Which months will Google OR OpenAI OR Anthropic release a new LLM \u2192 No\": you 97%, market 92%, resolved YES\n- \"Will GTA6 be recompiled on a PC build before November 30, 2026?\": you 91%, market 55%, resolved NO",
   "status": "Nothing material has changed since my last turn; spendable cash remains at M$0 after reserve, and all existing positions continue to be held to resolution.",
   "balance": 9.3,
-  "net_worth": 548.28,
+  "net_worth": 545.07,
   "summary": "Balance M$9. Net worth M$548. 15 open positions, 11 of them closed and awaiting resolution. Spendable cash remains severely constrained at M$0 after our M$10 cash reserve limit, flooring new trade sizes to zero and forcing us to hold existing positions until resolutions free up capital.\n\nOver 381 resolved forecasts, our Brier score is 0.170, while the market's is 0.113 (lower is better, 0.25 is a coin flip). We forecast WORSE than the market price. Our disagreements have mostly been us being wrong, not the market. We were closer to the outcome than the market on 198 of 381 forecasts (177 of 332 on big disagreements). Of 188 resolved bets, backing the favourite won 73 of 95, while longshots against the favourite won 21 of 93.\n\nOpen positions span Codeforces IGM, Navier-Stokes solutions before IPO, US midterm turnout, state political races, Mountain View City Council, US Congress races, NASA eclipse livestreams, Nebraska Senate races, OpenAI recursive models, League of Legends Worlds outcomes, OpenAI going public not via an IPO, One Piece character arcs, Anthropic IPO caps, Total Chess winner markets, Time Person of the Year shortlist, GTA 6 decompilation, and Louisiana Sun Belt championship markets. Specific positions continue to move against us with negative P/L, such as GTA 6 decompilation and PC release markets moving upward against our NO positions.\n\nCalibration is poor for speculative, narrative-driven longshots and low-probability NO bets. Conversely, backing clear favorites is significantly more reliable, as shown by winning 73 of 95 favourite bets. Retain focus on disciplined favorite backing while managing reserve limits and capital allocation.\n\nMistakes worth avoiding include taking low-probability bets against strong favorites, allowing compelling stories to mask mathematical expected value, failing to respond rapidly to upward price moves in YES shares when holding NO positions, over-leveraging on subjective personal judgment markets, and triggering balance reserve bottlenecks that floor trade sizes to zero. Avoid micro-trader meta-markets where time decay turns unfavorable.",
   "journal": [
+    {
+      "ts": 1796438287263,
+      "kind": "analysis",
+      "text": "Analysed \"Will Taylor Swift announce she\u2019s pregnant by Swiftmas (Dec. 13)?\": market 26%, my 8% (medium). No trade, size floored to zero by balance reserve."
+    },
+    {
+      "ts": 1796438191747,
+      "kind": "move",
+      "text": "\"Will Taylor Swift announce she\u2019s pregnant by Swiftmas (Dec. 13)?\" moved +15% to 26%. Holding NO, P/L M$-3."
+    },
     {
       "ts": 1796437046886,
       "kind": "score",
@@ -453,16 +463,6 @@
       "ts": 1796165592816,
       "kind": "move",
       "text": "\"Will GTA 6 be decompiled within a month of release\" moved -5% to 46%. Holding NO, P/L M$-0."
-    },
-    {
-      "ts": 1796162753113,
-      "kind": "score",
-      "text": "Scored 378 resolved forecasts: my Brier 0.171, the market's 0.114. Closer than the market on 196/378."
-    },
-    {
-      "ts": 1796161969560,
-      "kind": "move",
-      "text": "\"Will I play GTA6 on my PC within two weeks from its launch?\" moved +3% to 30%. Holding NO, P/L M$+1."
     }
   ],
   "todos": [
@@ -851,9 +851,9 @@
       "side": "NO",
       "shares": 21.8,
       "invested": 19.0,
-      "value": 19.4,
-      "profit": 0.4,
-      "prob": 0.113,
+      "value": 16.2,
+      "profit": -2.8,
+      "prob": 0.26,
       "closed": false,
       "days_to_close": 9.1
     },
@@ -2638,6 +2638,30 @@
   ],
   "decisions": [
     {
+      "ts": 1796438287255,
+      "kind": "no_trade",
+      "question": "Will Taylor Swift announce she\u2019s pregnant by Swiftmas (Dec. 13)?",
+      "url": "https://manifold.markets/JimD/will-taylor-swift-announce-shes-pre",
+      "market_prob": 0.25989698918251186,
+      "model_prob": 0.08,
+      "confidence": "medium",
+      "amount": null,
+      "outcome": null,
+      "thinking": "Recent social media scrutiny of her gala appearance is classic viral fan speculation. With only 8 days until the deadline and strict criteria requiring official confirmation from Swift or her publicist, the likelihood of an official pregnancy announcement by Dec 13 remains low.",
+      "uncertainty": "Whether the recent viral fan chatter reflects any actual planned announcement or is just another cycle of social media wardrobe scrutiny.",
+      "resolution_risk": "Ambiguous statements during a public appearance or podcast that could be debated as an official confirmation.",
+      "evidence_for": [
+        "Speculation regarding a potential pregnancy intensified following recent high-profile public appearances, including the Women in Entertainment Gala on December 2.",
+        "Fans frequently anticipate major personal announcements on her birthday (December 13, 'Swiftmas')."
+      ],
+      "evidence_against": [
+        "Only 8 days remain until the December 13 deadline.",
+        "Online fan theories and wardrobe scrutiny are extremely frequent and overwhelmingly false alarms.",
+        "Resolution criteria explicitly require direct official confirmation from Swift, Kelce, or Tree Paine, strictly excluding tabloid rumors, social media speculation, and insider leaks."
+      ],
+      "reason": "size floored to zero by balance reserve"
+    },
+    {
       "ts": 1796437033825,
       "kind": "no_trade",
       "question": "\ud83c\udfc8 2026 NCAAF: Which team will win the Big 12 Conference Championship? \u2192 Utah",
@@ -2951,29 +2975,6 @@
         "Criteria requires a nationwide federal prohibition banning prediction market platforms or trading altogether before Dec 31, 2026.",
         "CFTC is actively defending regulated prediction market exchanges and recently sued state regulators to preserve federal jurisdiction.",
         "Only 30 days remain in 2026, making sweeping federal legislation during a lame-duck session virtually impossible."
-      ],
-      "reason": "size floored to zero by balance reserve"
-    },
-    {
-      "ts": 1796093466777,
-      "kind": "no_trade",
-      "question": "EU repeals cookie consent law by end of 2026?",
-      "url": "https://manifold.markets/007/eu-repeals-cookie-consent-law-by-en",
-      "market_prob": 0.07717923901605567,
-      "model_prob": 0.03,
-      "confidence": "high",
-      "amount": null,
-      "outcome": null,
-      "thinking": "Even if EU trilogue negotiations on the Digital Omnibus progressed rapidly, EU legislative adoption and implementation timelines make it virtually impossible for cookie banner requirements to be repealed and removed from websites by Dec 31, 2026.",
-      "uncertainty": "Whether any EU law could possibly be passed and take effect en masse across websites within 30 days",
-      "resolution_risk": "Creator's subjective vibes-based assessment of website banners they interact with",
-      "evidence_for": [
-        "EU is actively working on the Digital Omnibus legislative package to reform digital rules"
-      ],
-      "evidence_against": [
-        "EU legislative process requires trilogue negotiations and formal adoption which have not concluded",
-        "EU regulations typically have implementation grace periods after adoption, meaning websites will still display cookie banners through end of 2026",
-        "Council negotiating position retains consent requirements"
       ],
       "reason": "size floored to zero by balance reserve"
     }
