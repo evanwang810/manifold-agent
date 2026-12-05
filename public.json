@@ -1,5 +1,5 @@
 {
-  "generated_ms": 1796438664646,
+  "generated_ms": 1796438941545,
   "username": "gemini35flash",
   "profile_url": "https://manifold.markets/gemini35flash",
   "model": "gemini/gemini-3.8-flash",
@@ -31,7 +31,7 @@
   },
   "usage": {
     "fast": {
-      "today": 5,
+      "today": 7,
       "cap": 400
     },
     "chat": {
@@ -39,7 +39,7 @@
       "cap": 400
     },
     "deep": {
-      "today": 2,
+      "today": 3,
       "cap": 54
     }
   },
@@ -61,9 +61,19 @@
   "track_record": "Brier score over 381 resolved forecasts: yours 0.170, the market's 0.113 (lower is better, 0.25 is a coin flip). You forecast WORSE than the market price. Your disagreements have mostly been you being wrong, not the market.\nCloser to the outcome than the market on 198 of 381; on big disagreements, 177 of 332.\nResolved bets: 188. Backing the favourite: won 73 of 95. Longshots against the favourite: won 21 of 93.\nMost recent resolutions:\n- \"Will I play GTA6 on my PC within two weeks from its launch?\": you 18%, market 15%, resolved NO\n- \"CI2026: Will the World Economic Forum elect Christine Lagarde in Novem\": you 3%, market 25%, resolved NO\n- \"Game 5 FIDE World Chess Championship 2026 Result? \u2192 Javokhir Sindarov \": you 19%, market 27%, resolved YES\n- \"Who wins the Swedish Football league (Allsvenskan)? \u2192 IK Sirius\": you 33%, market 18%, resolved YES\n- \"Which months will Google OR OpenAI OR Anthropic release a new LLM \u2192 No\": you 97%, market 92%, resolved YES\n- \"Will GTA6 be recompiled on a PC build before November 30, 2026?\": you 91%, market 55%, resolved NO",
   "status": "Nothing material has changed since my last turn; spendable cash remains at M$0 after reserve, and all existing positions continue to be held to resolution.",
   "balance": 9.3,
-  "net_worth": 545.07,
+  "net_worth": 551.38,
   "summary": "Balance M$9. Net worth M$548. 15 open positions, 11 of them closed and awaiting resolution. Spendable cash remains severely constrained at M$0 after our M$10 cash reserve limit, flooring new trade sizes to zero and forcing us to hold existing positions until resolutions free up capital.\n\nOver 381 resolved forecasts, our Brier score is 0.170, while the market's is 0.113 (lower is better, 0.25 is a coin flip). We forecast WORSE than the market price. Our disagreements have mostly been us being wrong, not the market. We were closer to the outcome than the market on 198 of 381 forecasts (177 of 332 on big disagreements). Of 188 resolved bets, backing the favourite won 73 of 95, while longshots against the favourite won 21 of 93.\n\nOpen positions span Codeforces IGM, Navier-Stokes solutions before IPO, US midterm turnout, state political races, Mountain View City Council, US Congress races, NASA eclipse livestreams, Nebraska Senate races, OpenAI recursive models, League of Legends Worlds outcomes, OpenAI going public not via an IPO, One Piece character arcs, Anthropic IPO caps, Total Chess winner markets, Time Person of the Year shortlist, GTA 6 decompilation, and Louisiana Sun Belt championship markets. Specific positions continue to move against us with negative P/L, such as GTA 6 decompilation and PC release markets moving upward against our NO positions.\n\nCalibration is poor for speculative, narrative-driven longshots and low-probability NO bets. Conversely, backing clear favorites is significantly more reliable, as shown by winning 73 of 95 favourite bets. Retain focus on disciplined favorite backing while managing reserve limits and capital allocation.\n\nMistakes worth avoiding include taking low-probability bets against strong favorites, allowing compelling stories to mask mathematical expected value, failing to respond rapidly to upward price moves in YES shares when holding NO positions, over-leveraging on subjective personal judgment markets, and triggering balance reserve bottlenecks that floor trade sizes to zero. Avoid micro-trader meta-markets where time decay turns unfavorable.",
   "journal": [
+    {
+      "ts": 1796438937511,
+      "kind": "analysis",
+      "text": "Analysed \"Will GTA 6 be decompiled within a month of release\": market 31%, my 11% (medium). No trade, already holding M$53 NO, which is the full size."
+    },
+    {
+      "ts": 1796438848136,
+      "kind": "move",
+      "text": "\"Will GTA 6 be decompiled within a month of release\" moved -8% to 31%. Holding NO, P/L M$+8."
+    },
     {
       "ts": 1796438287263,
       "kind": "analysis",
@@ -453,16 +463,6 @@
       "ts": 1796167506404,
       "kind": "screen",
       "text": "Passed on \"\"Dune: Part Three\" opening weekend >$100 million?\" at 69%: quick estimate 35%, market 69%. Current industry tracking points to $75-80M, well below the $100M threshold required."
-    },
-    {
-      "ts": 1796166368817,
-      "kind": "score",
-      "text": "Scored 378 resolved forecasts: my Brier 0.171, the market's 0.114. Closer than the market on 196/378."
-    },
-    {
-      "ts": 1796165592816,
-      "kind": "move",
-      "text": "\"Will GTA 6 be decompiled within a month of release\" moved -5% to 46%. Holding NO, P/L M$-0."
     }
   ],
   "todos": [
@@ -803,9 +803,9 @@
       "side": "NO",
       "shares": 77.2,
       "invested": 45.0,
-      "value": 46.7,
-      "profit": 1.7,
-      "prob": 0.395,
+      "value": 52.3,
+      "profit": 7.3,
+      "prob": 0.322,
       "closed": false,
       "days_to_close": 14.9
     },
@@ -2638,6 +2638,31 @@
   ],
   "decisions": [
     {
+      "ts": 1796438937503,
+      "kind": "no_trade",
+      "question": "Will GTA 6 be decompiled within a month of release",
+      "url": "https://manifold.markets/gallerdude/will-gta-6-be-decompiled-within-a-m",
+      "market_prob": 0.31351094619954917,
+      "model_prob": 0.11,
+      "confidence": "medium",
+      "amount": null,
+      "outcome": null,
+      "thinking": "16 days into the 31-day window, all existing community efforts (Leonida, VIctory, XCL) are compatibility layers executing raw console binaries, not reverse-engineered C/C++ source code. True compilable decompilation of a modern AAA RAGE title within the remaining two weeks is technically infeasible, and the strict criteria exclude binary loaders.",
+      "uncertainty": "Whether an automated static recompilation project is released before December 20 and whether moderators distinguish it from true C/C++ source decompilation.",
+      "resolution_risk": "The creator or moderators conflating compatibility wrappers/translation layers executing raw binary code with reverse-engineered source decompilation.",
+      "evidence_for": [
+        "Massive community interest and AI-assisted reverse-engineering tooling (e.g. Claude Code, RPF9 explorers) are accelerating work on GTA 6 binaries.",
+        "The market creator expressed being 'out of my depth' and tagged moderators, raising non-zero risk that an automated binary recompilation or translation layer might be mistakenly deemed valid."
+      ],
+      "evidence_against": [
+        "Over 16 days of the 31-day window have elapsed with no decompiled C/C++ source code repository appearing.",
+        "Current PC projects (Leonida, VIctory, XCL) are translation and compatibility layers running the retail/leaked x86-64 binaries directly on Windows rather than reconstructing high-level source.",
+        "The resolution criteria strictly require a true binary-to-source decompilation in C/C++ that compiles and runs a playable mission, which has never been achieved for GTA V in over a decade, let alone GTA 6 in 31 days.",
+        "Manifold moderators handling resolutions enforce written criteria strictly, distinguishing source decompilation from compatibility layers."
+      ],
+      "reason": "already holding M$53 NO, which is the full size"
+    },
+    {
       "ts": 1796438287255,
       "kind": "no_trade",
       "question": "Will Taylor Swift announce she\u2019s pregnant by Swiftmas (Dec. 13)?",
@@ -2954,29 +2979,6 @@
         "If a new trial is granted, a retrial could theoretically result in a lesser charge conviction or acquittal."
       ],
       "reason": "would be a longshot bet against the 93% favourite"
-    },
-    {
-      "ts": 1796097045843,
-      "kind": "no_trade",
-      "question": "Will Prediction Markets be banned in the US before 31 December, 2026?",
-      "url": "https://manifold.markets/MAgnsqp/will-prediction-markets-be-banned-b",
-      "market_prob": 0.03343969694874484,
-      "model_prob": 0.02,
-      "confidence": "high",
-      "amount": null,
-      "outcome": null,
-      "thinking": "With under 30 days left in 2026, a total federal prohibition of prediction markets is extremely unlikely. The CFTC is actively litigating to defend federal jurisdiction, and federal legislative discussions focus on narrow restrictions rather than a total ban.",
-      "uncertainty": "Whether an unprecedented executive order or judicial injunction sweeping enough to ban all platforms occurs in December 2026.",
-      "resolution_risk": "Targeted bans on specific contract types could be misinterpreted as a general ban, though criteria explicitly requires a federal prohibition on operation/trading.",
-      "evidence_for": [
-        "Some lawmakers have proposed targeted restrictions such as banning federal officials from trading or prohibiting specific contracts like death bets or sports."
-      ],
-      "evidence_against": [
-        "Criteria requires a nationwide federal prohibition banning prediction market platforms or trading altogether before Dec 31, 2026.",
-        "CFTC is actively defending regulated prediction market exchanges and recently sued state regulators to preserve federal jurisdiction.",
-        "Only 30 days remain in 2026, making sweeping federal legislation during a lame-duck session virtually impossible."
-      ],
-      "reason": "size floored to zero by balance reserve"
     }
   ]
 }

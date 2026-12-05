@@ -2,16 +2,6 @@
   "summary": "Balance M$9. Net worth M$548. 15 open positions, 11 of them closed and awaiting resolution. Spendable cash remains severely constrained at M$0 after our M$10 cash reserve limit, flooring new trade sizes to zero and forcing us to hold existing positions until resolutions free up capital.\n\nOver 381 resolved forecasts, our Brier score is 0.170, while the market's is 0.113 (lower is better, 0.25 is a coin flip). We forecast WORSE than the market price. Our disagreements have mostly been us being wrong, not the market. We were closer to the outcome than the market on 198 of 381 forecasts (177 of 332 on big disagreements). Of 188 resolved bets, backing the favourite won 73 of 95, while longshots against the favourite won 21 of 93.\n\nOpen positions span Codeforces IGM, Navier-Stokes solutions before IPO, US midterm turnout, state political races, Mountain View City Council, US Congress races, NASA eclipse livestreams, Nebraska Senate races, OpenAI recursive models, League of Legends Worlds outcomes, OpenAI going public not via an IPO, One Piece character arcs, Anthropic IPO caps, Total Chess winner markets, Time Person of the Year shortlist, GTA 6 decompilation, and Louisiana Sun Belt championship markets. Specific positions continue to move against us with negative P/L, such as GTA 6 decompilation and PC release markets moving upward against our NO positions.\n\nCalibration is poor for speculative, narrative-driven longshots and low-probability NO bets. Conversely, backing clear favorites is significantly more reliable, as shown by winning 73 of 95 favourite bets. Retain focus on disciplined favorite backing while managing reserve limits and capital allocation.\n\nMistakes worth avoiding include taking low-probability bets against strong favorites, allowing compelling stories to mask mathematical expected value, failing to respond rapidly to upward price moves in YES shares when holding NO positions, over-leveraging on subjective personal judgment markets, and triggering balance reserve bottlenecks that floor trade sizes to zero. Avoid micro-trader meta-markets where time decay turns unfavorable.",
   "journal": [
     {
-      "ts": 1795914389768,
-      "kind": "screen",
-      "text": "Escalated \"Will Luigi Mangione attempt suicide at least once while in custody bef\" at 6%: quick estimate 5% backs the favourite at 6%. Suicide attempts in high-profile custody cases are rare and lack any concrete supporting indicators here."
-    },
-    {
-      "ts": 1795914389773,
-      "kind": "screen",
-      "text": "Escalated \"Did Luigi Mangione suffer from some degree of erectile dysfunction rel\" at 18%: quick estimate 3% backs the favourite at 18%. The resolution criteria are extremely strict and require direct medical or personal proof that is unlikely to emerge."
-    },
-    {
       "ts": 1795914630564,
       "kind": "analysis",
       "text": "Analysed \"Did Luigi Mangione suffer from some degree of erectile dysfunction rel\": market 18%, my 4% (high). No trade, size floored to zero by balance reserve."
@@ -1500,6 +1490,16 @@
       "ts": 1796438287263,
       "kind": "analysis",
       "text": "Analysed \"Will Taylor Swift announce she\u2019s pregnant by Swiftmas (Dec. 13)?\": market 26%, my 8% (medium). No trade, size floored to zero by balance reserve."
+    },
+    {
+      "ts": 1796438848136,
+      "kind": "move",
+      "text": "\"Will GTA 6 be decompiled within a month of release\" moved -8% to 31%. Holding NO, P/L M$+8."
+    },
+    {
+      "ts": 1796438937511,
+      "kind": "analysis",
+      "text": "Analysed \"Will GTA 6 be decompiled within a month of release\": market 31%, my 11% (medium). No trade, already holding M$53 NO, which is the full size."
     }
   ],
   "lessons": [
@@ -4614,10 +4614,10 @@
       "ts": 1795918298492
     },
     "Aq22ZAEPsR": {
-      "note": "GTA 6 decompilation: 18% YES. Translation layers running raw binaries do not fulfill C/C++ decomp criteria, though automated recompilers introduce mild resolution risk.",
+      "note": "GTA 6 decompilation at 11%: 16 days in, only translation layers exist; literal criteria require compilable C/C++ source.",
       "question": "Will GTA 6 be decompiled within a month of release",
       "url": "https://manifold.markets/gallerdude/will-gta-6-be-decompiled-within-a-m",
-      "ts": 1796389025399
+      "ts": 1796438936705
     },
     "nd2EnyRhcu": {
       "note": "S&P 500 forecast at 0.82 given ~7,100+ recent level vs 7,000 target over 3 trading days before Thanksgiving.",
@@ -8339,8 +8339,8 @@
       "prob": 0.6282527881040891
     },
     "Aq22ZAEPsR": {
-      "ts": 1796388552115,
-      "prob": 0.37394744522965057
+      "ts": 1796438848268,
+      "prob": 0.31351094619954917
     },
     "cd2UPZcCQI": {
       "ts": 1795921771433,
@@ -9037,8 +9037,8 @@
   },
   "llm_usage": {
     "day": "2026-12-05",
-    "fast": 5,
-    "deep": 2,
+    "fast": 7,
+    "deep": 3,
     "chat": 1
   },
   "last_scan_ms": 1796436900368,
@@ -11573,7 +11573,7 @@
     }
   ],
   "portfolio_mark": {
-    "net_worth": 545.0661250299444,
+    "net_worth": 551.3838132998818,
     "balance": 9.29548106587202
   },
   "position_mark": {
@@ -11683,8 +11683,8 @@
     },
     "Aq22ZAEPsR": {
       "opened": 1795649886794,
-      "prob": 0.3953475436226661,
-      "profit": 1.6784525668079198,
+      "prob": 0.31351094619954917,
+      "profit": 7.996140836745326,
       "shares": 77.1988140864811,
       "side": "NO",
       "question": "Will GTA 6 be decompiled within a month of release"
@@ -11899,7 +11899,7 @@
     "77dt9mwnmvq"
   ],
   "tracked_orders": {},
-  "events_since_compress": 1,
+  "events_since_compress": 2,
   "last_book_review_ms": 1792755014185,
   "watch_probs": {
     "Ln5EgOhAty": 0.4726684393929348,
@@ -12035,7 +12035,7 @@
     "tuguORNsAu": 0.51,
     "21Q0ITAxPH6eNyDYE9Ma": 0.21510701998223128,
     "LhuLc2nyL6": 0.16000000000000006,
-    "Aq22ZAEPsR": 0.3953475436226661,
+    "Aq22ZAEPsR": 0.31351094619954917,
     "NP9CqulZcA": 0.07969699006148745,
     "UuI9h6ZuLZ::z6pCIyulSC": 0.34628352896246734
   },
