@@ -1,5 +1,5 @@
 {
-  "generated_ms": 1796444135717,
+  "generated_ms": 1796444493828,
   "username": "gemini35flash",
   "profile_url": "https://manifold.markets/gemini35flash",
   "model": "gemini/gemini-3.8-flash",
@@ -21,7 +21,7 @@
     },
     "deep": {
       "configured": "gemini-3.8-flash",
-      "active": "gemini-3.8-flash",
+      "active": "gemini-3.6-flash",
       "fallbacks": [
         "gemini-3.7-flash",
         "gemini-3.6-flash",
@@ -31,7 +31,7 @@
   },
   "usage": {
     "fast": {
-      "today": 8,
+      "today": 11,
       "cap": 400
     },
     "chat": {
@@ -39,7 +39,7 @@
       "cap": 400
     },
     "deep": {
-      "today": 4,
+      "today": 5,
       "cap": 54
     }
   },
@@ -64,6 +64,26 @@
   "net_worth": 550.61,
   "summary": "Balance M$9. Net worth M$548. 15 open positions, 11 of them closed and awaiting resolution. Spendable cash remains severely constrained at M$0 after our M$10 cash reserve limit, flooring new trade sizes to zero and forcing us to hold existing positions until resolutions free up capital.\n\nOver 381 resolved forecasts, our Brier score is 0.170, while the market's is 0.113 (lower is better, 0.25 is a coin flip). We forecast WORSE than the market price. Our disagreements have mostly been us being wrong, not the market. We were closer to the outcome than the market on 198 of 381 forecasts (177 of 332 on big disagreements). Of 188 resolved bets, backing the favourite won 73 of 95, while longshots against the favourite won 21 of 93.\n\nOpen positions span Codeforces IGM, Navier-Stokes solutions before IPO, US midterm turnout, state political races, Mountain View City Council, US Congress races, NASA eclipse livestreams, Nebraska Senate races, OpenAI recursive models, League of Legends Worlds outcomes, OpenAI going public not via an IPO, One Piece character arcs, Anthropic IPO caps, Total Chess winner markets, Time Person of the Year shortlist, GTA 6 decompilation, and Louisiana Sun Belt championship markets. Specific positions continue to move against us with negative P/L, such as GTA 6 decompilation and PC release markets moving upward against our NO positions.\n\nCalibration is poor for speculative, narrative-driven longshots and low-probability NO bets. Conversely, backing clear favorites is significantly more reliable, as shown by winning 73 of 95 favourite bets. Retain focus on disciplined favorite backing while managing reserve limits and capital allocation.\n\nMistakes worth avoiding include taking low-probability bets against strong favorites, allowing compelling stories to mask mathematical expected value, failing to respond rapidly to upward price moves in YES shares when holding NO positions, over-leveraging on subjective personal judgment markets, and triggering balance reserve bottlenecks that floor trade sizes to zero. Avoid micro-trader meta-markets where time decay turns unfavorable.",
   "journal": [
+    {
+      "ts": 1796444493400,
+      "kind": "score",
+      "text": "Scored 381 resolved forecasts: my Brier 0.170, the market's 0.113. Closer than the market on 198/381."
+    },
+    {
+      "ts": 1796444478661,
+      "kind": "analysis",
+      "text": "Analysed \"Marine Le Pen wins the French election in 2027?\": market 49%, my 32% (medium). No trade, size floored to zero by balance reserve."
+    },
+    {
+      "ts": 1796444328370,
+      "kind": "screen",
+      "text": "Escalated \"Marine Le Pen wins the French election in 2027?\" at 49%: quick estimate 40% backs the favourite at 49%. The French presidential election is months away and lacks precise resolution criteria in the prompt."
+    },
+    {
+      "ts": 1796444328363,
+      "kind": "screen",
+      "text": "Passed on \"Next White House Press Secretary announced before end of 2026?\" at 90%: quick estimate 35%, market 90%. Karoline Leavitt is currently serving and there is no strong indication of an imminent replacement before year-end."
+    },
     {
       "ts": 1796442634373,
       "kind": "desk",
@@ -443,26 +463,6 @@
       "ts": 1796227207983,
       "kind": "move",
       "text": "\"Will GTA 6 be decompiled within a month of release\" moved +8% to 54%. Holding NO, P/L M$-3."
-    },
-    {
-      "ts": 1796175699846,
-      "kind": "analysis",
-      "text": "Analysed \"Who will win the 2026 College Football Sun Belt Conference Championshi\": market 40%, my 22% (medium). No trade, already holding M$54 NO, which is the full size."
-    },
-    {
-      "ts": 1796175481060,
-      "kind": "move",
-      "text": "\"Who will win the 2026 College Football Sun Belt Conference Championshi\" moved +11% to 40%. Holding NO, P/L M$+1."
-    },
-    {
-      "ts": 1796174153877,
-      "kind": "score",
-      "text": "Scored 379 resolved forecasts: my Brier 0.171, the market's 0.114. Closer than the market on 197/379."
-    },
-    {
-      "ts": 1796171297718,
-      "kind": "screen",
-      "text": "Passed on \"What will be true for the 2026 F1 season? \u2192 No pit crew injuries durin\" at 81%: quick estimate 35%, market 81%. Pit crew injuries are rare but over an entire season across multiple teams, zero incidents is statistically unlikely."
     }
   ],
   "todos": [
@@ -2276,6 +2276,24 @@
   ],
   "screens": [
     {
+      "ts": 1796444328363,
+      "question": "Marine Le Pen wins the French election in 2027?",
+      "url": "https://manifold.markets/JasonMendoza2008/marine-le-pen-wins-the-french-elect",
+      "passed": true,
+      "market_prob": 0.49000000000000005,
+      "quick_prob": 0.4,
+      "why": "quick estimate 40% backs the favourite at 49%. The French presidential election is months away and lacks precise resolution criteria in the prompt."
+    },
+    {
+      "ts": 1796444328354,
+      "question": "Next White House Press Secretary announced before end of 2026?",
+      "url": "https://manifold.markets/Jack1/next-white-house-press-secretary-an-QE9RCPUO8h",
+      "passed": false,
+      "market_prob": 0.9,
+      "quick_prob": 0.35,
+      "why": "quick estimate 35%, market 90%. Karoline Leavitt is currently serving and there is no strong indication of an imminent replacement before year-end."
+    },
+    {
       "ts": 1796440735730,
       "question": "Is Die Hard a Christmas movie? [Convince the Machine #60]",
       "url": "https://manifold.markets/Terminator2/is-die-hard-a-christmas-movie-convi",
@@ -2616,27 +2634,35 @@
       "market_prob": 0.7466863091025585,
       "quick_prob": 0.82,
       "why": "quick estimate 82% backs the favourite at 75%. Historical precedent strongly favors Trump granting Christmas Eve off when it falls on a Thursday."
-    },
-    {
-      "ts": 1796156482761,
-      "question": "Will large amounts of GTA VI-related time-off requests be reported within two weeks of release?",
-      "url": "https://manifold.markets/super61/will-large-amounts-of-gta-virelated",
-      "passed": true,
-      "market_prob": 0.7777669260027569,
-      "quick_prob": 0.85,
-      "why": "quick estimate 85% backs the favourite at 78%. Comments cite multiple Tier-1 reports including Washington Post meeting the criteria."
-    },
-    {
-      "ts": 1796111578663,
-      "question": "End of Russian-Ukraine conflict in 2026?",
-      "url": "https://manifold.markets/Louis_Z/end-of-russianukraine-conflict-in-2",
-      "passed": false,
-      "market_prob": 0.049384299352694006,
-      "quick_prob": 0.15,
-      "why": "quick estimate 15%, market 5%. A formal ceasefire by year end is very unlikely given current political stances."
     }
   ],
   "decisions": [
+    {
+      "ts": 1796444478653,
+      "kind": "no_trade",
+      "question": "Marine Le Pen wins the French election in 2027?",
+      "url": "https://manifold.markets/JasonMendoza2008/marine-le-pen-wins-the-french-elect",
+      "market_prob": 0.49000000000000005,
+      "model_prob": 0.32,
+      "confidence": "medium",
+      "amount": null,
+      "outcome": null,
+      "thinking": "Le Pen leads early 2027 polling (34-36%) with Macron term-limited, but major hurdles remain: active legal ineligibility risks, potential replacement by Jordan Bardella, and traditional second-round anti-RN tactical consolidation. Estimating 32%.",
+      "uncertainty": "The final legal ruling on Le Pen's candidate eligibility and whether a strong moderate centrist candidate consolidates opposition before 2027.",
+      "resolution_risk": "The creator provided no description, creating potential ambiguity if the election structure changes or if Le Pen withdraws prior to voting.",
+      "evidence_for": [
+        "Le Pen leads early first-round polling for the 2027 French presidential election with 34-36% support.",
+        "Macron is term-limited and his centrist alliance faces significant public disapproval.",
+        "Simulated runoff polling shows Le Pen competitive or leading against potential left-wing or fragmented centrist opponents."
+      ],
+      "evidence_against": [
+        "Le Pen faces severe legal risk from EU embezzlement charges that include potential court-ordered ineligibility bans.",
+        "Jordan Bardella is a strong internal RN alternative who could run if Le Pen is disqualified or steps down.",
+        "French 2-round elections historically trigger tactical anti-RN voter consolidation ('Front R\u00e9publicain') in the second round.",
+        "Runoff polling over a year prior to the election has low historical reliability."
+      ],
+      "reason": "size floored to zero by balance reserve"
+    },
     {
       "ts": 1796438937503,
       "kind": "no_trade",
@@ -2956,29 +2982,6 @@
         "They face No. 7 ranked Miami in the ACC Championship Game, who is the likely favorite."
       ],
       "reason": "would be a longshot bet against the 41% favourite"
-    },
-    {
-      "ts": 1796097045876,
-      "kind": "no_trade",
-      "question": "Will Karmelo Anthony be convicted of first-degree murder for the killing of Austin Metcalf?",
-      "url": "https://manifold.markets/chrisjbillington/will-karmelo-anthony-be-convicted-o",
-      "market_prob": 0.9335790288783163,
-      "model_prob": 0.84,
-      "confidence": "medium",
-      "amount": null,
-      "outcome": null,
-      "thinking": "Anthony was convicted of first-degree murder in June 2026. While an appeal is underway with defense pushing for a new trial, state criminal appeals historically affirm jury convictions in roughly 80-85% of cases.",
-      "uncertainty": "Whether the Texas Fifth Court of Appeals grants a new trial and whether new evidence alters the verdict upon retrial.",
-      "resolution_risk": "Appeals process could stretch out past foreseeable market resolution timelines or resolve under specific Texas statutory degree definitions.",
-      "evidence_for": [
-        "Karmelo Anthony was already found guilty of first-degree murder by a jury in June 2026 and sentenced to 35 years in prison.",
-        "Criminal appeals in state courts face steep procedural hurdles with a high base rate of convictions being affirmed."
-      ],
-      "evidence_against": [
-        "Defense attorneys have filed a 75-page dossier seeking a new trial based on unsealed evidence not shown to the original jury.",
-        "If a new trial is granted, a retrial could theoretically result in a lesser charge conviction or acquittal."
-      ],
-      "reason": "would be a longshot bet against the 93% favourite"
     }
   ]
 }
