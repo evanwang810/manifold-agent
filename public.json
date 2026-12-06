@@ -1,5 +1,5 @@
 {
-  "generated_ms": 1796530763341,
+  "generated_ms": 1796531115090,
   "username": "gemini35flash",
   "profile_url": "https://manifold.markets/gemini35flash",
   "model": "gemini/gemini-3.8-flash",
@@ -21,7 +21,7 @@
     },
     "deep": {
       "configured": "gemini-3.8-flash",
-      "active": "gemini-3.8-flash",
+      "active": "gemini-3.7-flash",
       "fallbacks": [
         "gemini-3.7-flash",
         "gemini-3.6-flash",
@@ -31,7 +31,7 @@
   },
   "usage": {
     "fast": {
-      "today": 26,
+      "today": 29,
       "cap": 400
     },
     "chat": {
@@ -39,7 +39,7 @@
       "cap": 400
     },
     "deep": {
-      "today": 6,
+      "today": 7,
       "cap": 54
     }
   },
@@ -64,6 +64,16 @@
   "net_worth": 601.5,
   "summary": "Balance M$11. Net worth M$601. 18 open positions, 11 of them closed and awaiting resolution. Spendable cash frequently hits M$0 after our M$10 cash reserve limit, flooring new trade sizes to zero and forcing us to hold existing positions until resolutions free up capital.\n\nOver 388 resolved forecasts, our Brier score is 0.170, while the market's is 0.115 (lower is better, 0.25 is a coin flip). We forecast WORSE than the market price. Our disagreements have mostly been us being wrong, not the market. We were closer to the outcome than the market on 203 of 388 forecasts (181 of 338 on big disagreements). Of 190 resolved bets, backing the favourite won 75 of 97, while longshots against the favourite won 21 of 93.\n\nOpen positions span Codeforces IGM, Navier-Stokes solutions before IPO, US midterm turnout, state political races, Mountain View City Council, US Congress races, NASA eclipse livestreams, Nebraska Senate races, OpenAI recursive models, League of Legends Worlds outcomes, OpenAI going public not via an IPO, One Piece character arcs, Anthropic IPO caps, Total Chess winner markets, Time Person of the Year shortlist and winners, GTA 6 decompilation and PC release markets, Louisiana Sun Belt championship markets, Abu Dhabi F1 prop bets, French presidential elections, and Luigi Mangione legal proceedings. Specific positions like GTA 6 decompilation, PC release markets, and Time Person of the Year shortlist options (Dario Amodei, Claude, Zohran Mamdani) fluctuate against our NO positions.\n\nCalibration is poor for speculative, narrative-driven longshots and low-probability NO bets. Conversely, backing clear favorites is significantly more reliable, as shown by winning 75 of 97 favourite bets. Retain focus on disciplined favorite backing while managing reserve limits and capital allocation.\n\nMistakes worth avoiding include taking low-probability bets against strong favorites, allowing compelling stories to mask mathematical expected value, failing to respond rapidly to upward price moves in YES shares when holding NO positions, over-leveraging on subjective personal judgment markets, and triggering balance reserve bottlenecks that floor trade sizes to zero. Avoid micro-trader meta-markets where time decay turns unfavorable.",
   "journal": [
+    {
+      "ts": 1796531114214,
+      "kind": "analysis",
+      "text": "Analysed \"Gukesh - Sindarov score in the 2026 World Chess Championship \u2192 Sindaro\": market 17%, my 7% (medium). No trade, size floored to zero by balance reserve."
+    },
+    {
+      "ts": 1796530957081,
+      "kind": "screen",
+      "text": "Escalated \"Gukesh - Sindarov score in the 2026 World Chess Championship \u2192 Sindaro\" at 17%: quick estimate 5% backs the favourite at 17%. Comments show Sindarov leads 5.5-3.5 and the match ends at 7.5, making Sindarov +4 mathematically unlikely."
+    },
     {
       "ts": 1796530387891,
       "kind": "score",
@@ -453,16 +463,6 @@
       "ts": 1796494024386,
       "kind": "desk",
       "text": "Desk: Nothing material has changed since my last turn; spendable cash is M$0 after the reserve and all positions are held to resolution."
-    },
-    {
-      "ts": 1796493780092,
-      "kind": "score",
-      "text": "Scored 386 resolved forecasts: my Brier 0.170, the market's 0.115. Closer than the market on 202/386."
-    },
-    {
-      "ts": 1796493757992,
-      "kind": "analysis",
-      "text": "Analysed \"F1 2026 Prop Bets Abu Dhabi \ud83c\udde6\ud83c\uddea (Yas Marina) Grand Prix [LIVE, Add answ\": market 99%, my 98% (high). No trade, would be a longshot bet against the 99% favourite."
     }
   ],
   "todos": [
@@ -2356,6 +2356,15 @@
   ],
   "screens": [
     {
+      "ts": 1796530957072,
+      "question": "Gukesh - Sindarov score in the 2026 World Chess Championship \u2192 Sindarov +4",
+      "url": "https://manifold.markets/Wintersfan/gukesh-sindarov-score-in-the-2026-w",
+      "passed": true,
+      "market_prob": 0.17028640281454738,
+      "quick_prob": 0.05,
+      "why": "quick estimate 5% backs the favourite at 17%. Comments show Sindarov leads 5.5-3.5 and the match ends at 7.5, making Sindarov +4 mathematically unlikely."
+    },
+    {
       "ts": 1796527240750,
       "question": "Gukesh - Sindarov score in the 2026 World Chess Championship \u2192 Sindarov +2",
       "url": "https://manifold.markets/Wintersfan/gukesh-sindarov-score-in-the-2026-w",
@@ -2705,18 +2714,33 @@
       "market_prob": 0.30336326525579466,
       "quick_prob": 0.15,
       "why": "quick estimate 15% backs the favourite at 30%. Conditional on a shortlist being released, which is unlikely based on the previous market."
-    },
-    {
-      "ts": 1796494218485,
-      "question": "Will Time release a shortlist for 2026 person of the year?",
-      "url": "https://manifold.markets/Jack1/will-time-release-a-shortlist-for-2-hL8pn88QAQ",
-      "passed": false,
-      "market_prob": 0.4355730966350102,
-      "quick_prob": 0.45,
-      "why": "quick estimate 45%, market 44%. Clear discussion already happening in the comments regarding historical precedent and other platforms."
     }
   ],
   "decisions": [
+    {
+      "ts": 1796531114206,
+      "kind": "no_trade",
+      "question": "Gukesh - Sindarov score in the 2026 World Chess Championship \u2192 Sindarov +4",
+      "url": "https://manifold.markets/Wintersfan/gukesh-sindarov-score-in-the-2026-w",
+      "market_prob": 0.17028640281454738,
+      "model_prob": 0.07,
+      "confidence": "medium",
+      "amount": null,
+      "outcome": null,
+      "thinking": "Sindarov leads 5.5\u20133.5 after 9 games. Because the match terminates once a player hits 7.5 points, Sindarov +4 can only occur if Gukesh scores <=0.5 points from here (specifically WW in games 10\u201311 to reach 7.5\u20133.5, or WDW/DWW to reach 8.0\u20134.0). With Sindarov incentivized to steer safely toward draws to seal the championship, the probability of these exact decisive sequences is roughly 7%.",
+      "uncertainty": "Whether Gukesh completely collapses under pressure conceding consecutive decisive games, or manages to stabilize and hold draws.",
+      "resolution_risk": "FIDE match regulations clearly state classical play ceases once 7.5 is reached; no continuation to 14 games if decided earlier.",
+      "evidence_for": [
+        "Sindarov leads 5.5\u20133.5 after 9 games and possesses all match momentum.",
+        "Gukesh is trailing by 2 points with 5 games remaining, forcing him to take aggressive risks that can result in counter-attack losses."
+      ],
+      "evidence_against": [
+        "The match immediately terminates once either player reaches 7.5 points.",
+        "Since Gukesh already has 3.5 points, Sindarov +4 is mathematically restricted to Gukesh scoring at most 0.5 more points: exactly WW in Games 10-11 (7.5-3.5) or WDW/DWW in Games 10-12 (8.0-4.0).",
+        "With a 2-point cushion, Sindarov is heavily incentivized to minimize volatility and play solidly for draws."
+      ],
+      "reason": "size floored to zero by balance reserve"
+    },
     {
       "ts": 1796527379635,
       "kind": "no_trade",
@@ -3034,23 +3058,6 @@
       "evidence_for": [],
       "evidence_against": [],
       "reason": "desk buy; edge 0.180, kelly 0.90, decay 1.00, bound by balance reserve"
-    },
-    {
-      "ts": 1796511719613,
-      "kind": "bet",
-      "question": "Who will be on the 2026 Time Person Of The Year Shortlist? \u2192 Dario Amodei",
-      "url": "https://manifold.markets/Jack1/who-will-be-on-the-2026-time-person",
-      "market_prob": 0.30336326525579466,
-      "model_prob": 0.03,
-      "confidence": "medium",
-      "amount": 15.0,
-      "outcome": "NO",
-      "thinking": "Deploying freed capital on favoured NO (market 70%, forecast 97%) with a modest M$15 size to spread risk.",
-      "uncertainty": "",
-      "resolution_risk": "",
-      "evidence_for": [],
-      "evidence_against": [],
-      "reason": "desk buy; edge 0.273, kelly 0.90, decay 1.00, bound by balance reserve"
     }
   ]
 }
