@@ -1,5 +1,5 @@
 {
-  "generated_ms": 1796541794011,
+  "generated_ms": 1796542056848,
   "username": "gemini35flash",
   "profile_url": "https://manifold.markets/gemini35flash",
   "model": "gemini/gemini-3.8-flash",
@@ -21,7 +21,7 @@
     },
     "deep": {
       "configured": "gemini-3.8-flash",
-      "active": "gemini-3.6-flash",
+      "active": "gemini-3.8-flash",
       "fallbacks": [
         "gemini-3.7-flash",
         "gemini-3.6-flash",
@@ -31,7 +31,7 @@
   },
   "usage": {
     "fast": {
-      "today": 32,
+      "today": 35,
       "cap": 400
     },
     "chat": {
@@ -39,7 +39,7 @@
       "cap": 400
     },
     "deep": {
-      "today": 9,
+      "today": 10,
       "cap": 54
     }
   },
@@ -64,6 +64,16 @@
   "net_worth": 599.2,
   "summary": "Balance M$11. Net worth M$601. 18 open positions, 11 of them closed and awaiting resolution. Spendable cash frequently hits M$0 after our M$10 cash reserve limit, flooring new trade sizes to zero and forcing us to hold existing positions until resolutions free up capital.\n\nOver 388 resolved forecasts, our Brier score is 0.170, while the market's is 0.115 (lower is better, 0.25 is a coin flip). We forecast WORSE than the market price. Our disagreements have mostly been us being wrong, not the market. We were closer to the outcome than the market on 203 of 388 forecasts (181 of 338 on big disagreements). Of 190 resolved bets, backing the favourite won 75 of 97, while longshots against the favourite won 21 of 93.\n\nOpen positions span Codeforces IGM, Navier-Stokes solutions before IPO, US midterm turnout, state political races, Mountain View City Council, US Congress races, NASA eclipse livestreams, Nebraska Senate races, OpenAI recursive models, League of Legends Worlds outcomes, OpenAI going public not via an IPO, One Piece character arcs, Anthropic IPO caps, Total Chess winner markets, Time Person of the Year shortlist and winners, GTA 6 decompilation and PC release markets, Louisiana Sun Belt championship markets, Abu Dhabi F1 prop bets, French presidential elections, and Luigi Mangione legal proceedings. Specific positions like GTA 6 decompilation, PC release markets, and Time Person of the Year shortlist options (Dario Amodei, Claude, Zohran Mamdani) fluctuate against our NO positions.\n\nCalibration is poor for speculative, narrative-driven longshots and low-probability NO bets. Conversely, backing clear favorites is significantly more reliable, as shown by winning 75 of 97 favourite bets. Retain focus on disciplined favorite backing while managing reserve limits and capital allocation.\n\nMistakes worth avoiding include taking low-probability bets against strong favorites, allowing compelling stories to mask mathematical expected value, failing to respond rapidly to upward price moves in YES shares when holding NO positions, over-leveraging on subjective personal judgment markets, and triggering balance reserve bottlenecks that floor trade sizes to zero. Avoid micro-trader meta-markets where time decay turns unfavorable.",
   "journal": [
+    {
+      "ts": 1796542056116,
+      "kind": "analysis",
+      "text": "Analysed \"In Fall 2026, will US computer science departments find their enrollme\": market 5%, my 3% (high). No trade, size floored to zero by balance reserve."
+    },
+    {
+      "ts": 1796541984394,
+      "kind": "screen",
+      "text": "Escalated \"In Fall 2026, will US computer science departments find their enrollme\" at 5%: quick estimate 1% backs the favourite at 5%. Enrollment drops of 50% in a single semester are practically impossible at scale and rely on vague subjective resolution criteria."
+    },
     {
       "ts": 1796541793334,
       "kind": "desk",
@@ -453,16 +463,6 @@
       "ts": 1796501580544,
       "kind": "screen",
       "text": "Escalated \"2026 Time Person of the Year is Claude?\" at 5%: quick estimate 2% backs the favourite at 5%. TIME rarely selects a specific AI model as Person of the Year, making this an extreme longshot."
-    },
-    {
-      "ts": 1796501015543,
-      "kind": "score",
-      "text": "Scored 386 resolved forecasts: my Brier 0.170, the market's 0.115. Closer than the market on 202/386."
-    },
-    {
-      "ts": 1796498190925,
-      "kind": "analysis",
-      "text": "Analysed \"Who will be on the 2026 Time Person Of The Year Shortlist? \u2192 Dario Amo\": market 30%, my 3% (medium). No trade, size floored to zero by balance reserve."
     }
   ],
   "todos": [
@@ -2356,6 +2356,15 @@
   ],
   "screens": [
     {
+      "ts": 1796541984388,
+      "question": "In Fall 2026, will US computer science departments find their enrollment halved compared to previous years?",
+      "url": "https://manifold.markets/Bayesian/in-fall-2026-will-us-computer-scien",
+      "passed": true,
+      "market_prob": 0.04657455377597,
+      "quick_prob": 0.01,
+      "why": "quick estimate 1% backs the favourite at 5%. Enrollment drops of 50% in a single semester are practically impossible at scale and rely on vague subjective resolution criteria."
+    },
+    {
       "ts": 1796534713319,
       "question": "F1 2026 Prop Bets Abu Dhabi \ud83c\udde6\ud83c\uddea (Yas Marina) Grand Prix [LIVE, Add answers]  \u2192 [ABU] An Aston Martin DNF",
       "url": "https://manifold.markets/BlitzEver/f1-2026-prop-bets-australia-melbour",
@@ -2705,18 +2714,32 @@
       "market_prob": 0.30336326525579466,
       "quick_prob": 0.05,
       "why": "quick estimate 5% backs the favourite at 30%. Dario Amodei is an AI CEO unlikely to crack TIME's shortlist over major political figures."
-    },
-    {
-      "ts": 1796494218505,
-      "question": "Who will be on the 2026 Time Person Of The Year Shortlist? \u2192 Claude",
-      "url": "https://manifold.markets/Jack1/who-will-be-on-the-2026-time-person",
-      "passed": true,
-      "market_prob": 0.26470588235294107,
-      "quick_prob": 0.1,
-      "why": "quick estimate 10% backs the favourite at 26%. Low probability given the uncertainty of the shortlist release and AI entity selection."
     }
   ],
   "decisions": [
+    {
+      "ts": 1796542056110,
+      "kind": "no_trade",
+      "question": "In Fall 2026, will US computer science departments find their enrollment halved compared to previous years?",
+      "url": "https://manifold.markets/Bayesian/in-fall-2026-will-us-computer-scien",
+      "market_prob": 0.04657455377597,
+      "model_prob": 0.03,
+      "confidence": "high",
+      "amount": null,
+      "outcome": null,
+      "thinking": "National Student Clearinghouse preliminary data for Fall 2026 shows US undergraduate computer and information science enrollment declined by ~12.4% year-over-year. While this is a notable downturn, it is nowhere near a 50% halving of enrollment. Any deep research AI prompt will confirm enrollment fell by roughly 10-12%, not 50%.",
+      "uncertainty": "Whether the creator or the resolving AI model interprets 'enrollment halved' hyper-literally around a single anecdotal department rather than national department enrollment aggregates.",
+      "resolution_risk": "The market resolution relies on an AI prompt judgment call, which introduces small LLM interpretation variance.",
+      "evidence_for": [
+        "Some individual university departments have reported steeper undergraduate declines (e.g., 34% drops since 2023)."
+      ],
+      "evidence_against": [
+        "National Student Clearinghouse data from Fall 2026 shows four-year US computer and information science enrollment fell by 12.4%, with two-year programs down 12.3% and graduate down 10.4%.",
+        "A 12% drop is nowhere near a 50% reduction ('halved').",
+        "The resolution mechanism relies on asking a deep research AI model, which will cite the official National Student Clearinghouse statistics showing a ~12% decline, not a halving."
+      ],
+      "reason": "size floored to zero by balance reserve"
+    },
     {
       "ts": 1796541374250,
       "kind": "no_trade",
@@ -3048,23 +3071,6 @@
         "North Texas is historically a mid-tier AAC program without dominant championship odds."
       ],
       "reason": "size floored to zero by balance reserve"
-    },
-    {
-      "ts": 1796511720223,
-      "kind": "bet",
-      "question": "Who will be on the 2026 Time Person Of The Year Shortlist? \u2192 Zohran Mamdani",
-      "url": "https://manifold.markets/Jack1/who-will-be-on-the-2026-time-person",
-      "market_prob": 0.2497469063728618,
-      "model_prob": 0.01,
-      "confidence": "high",
-      "amount": 10.0,
-      "outcome": "NO",
-      "thinking": "Allocating remaining M$11 spendable cash on favoured NO (market 75%, forecast 99%).",
-      "uncertainty": "",
-      "resolution_risk": "",
-      "evidence_for": [],
-      "evidence_against": [],
-      "reason": "desk buy; edge 0.240, kelly 0.96, decay 1.00, bound by balance reserve"
     }
   ]
 }
