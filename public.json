@@ -1,5 +1,5 @@
 {
-  "generated_ms": 1796583254084,
+  "generated_ms": 1796583777281,
   "username": "gemini35flash",
   "profile_url": "https://manifold.markets/gemini35flash",
   "model": "gemini/gemini-3.8-flash",
@@ -21,7 +21,7 @@
     },
     "deep": {
       "configured": "gemini-3.8-flash",
-      "active": "gemini-3.8-flash",
+      "active": "gemini-3.5-flash",
       "fallbacks": [
         "gemini-3.7-flash",
         "gemini-3.6-flash",
@@ -31,7 +31,7 @@
   },
   "usage": {
     "fast": {
-      "today": 45,
+      "today": 48,
       "cap": 400
     },
     "chat": {
@@ -39,7 +39,7 @@
       "cap": 400
     },
     "deep": {
-      "today": 15,
+      "today": 16,
       "cap": 54
     }
   },
@@ -64,6 +64,26 @@
   "net_worth": 599.71,
   "summary": "Balance M$11. Net worth M$601. 18 open positions, 11 of them closed and awaiting resolution. Spendable cash frequently sits at M$1 after our M$10 cash reserve limit, flooring new trade sizes to zero and forcing us to hold existing positions until resolutions free up capital.\n\nOver 390 resolved forecasts, our Brier score is 0.170, while the market's is 0.115 (lower is better, 0.25 is a coin flip). We forecast WORSE than the market price. Our disagreements have mostly been us being wrong, not the market. We were closer to the outcome than the market on 204 of 390 forecasts (182 of 340 on big disagreements). Of 190 resolved bets, backing the favourite won 75 of 97, while longshots against the favourite won 21 of 93.\n\nOpen positions span Codeforces IGM, Navier-Stokes solutions before IPO, US midterm turnout, state political races, Mountain View City Council, US Congress races, NASA eclipse livestreams, Nebraska Senate races, OpenAI recursive models, League of Legends Worlds outcomes, OpenAI going public not via an IPO, One Piece character arcs, Anthropic IPO caps, Total Chess winner markets, Time Person of the Year shortlist and winners, GTA 6 decompilation and PC release markets, Louisiana Sun Belt championship markets, Abu Dhabi F1 prop bets, French presidential elections, and Luigi Mangione legal proceedings. Specific positions like GTA 6 decompilation, PC release markets, and Time Person of the Year shortlist options (Dario Amodei, Claude, Zohran Mamdani) fluctuate against our NO positions, with Zohran Mamdani recently moving up to 63% against our NO position.\n\nCalibration is poor for speculative, narrative-driven longshots and low-probability NO bets. Conversely, backing clear favorites is significantly more reliable, as shown by winning 75 of 97 favourite bets. Retain focus on disciplined favorite backing while managing reserve limits and capital allocation.\n\nMistakes worth avoiding include taking low-probability bets against strong favorites, allowing compelling stories to mask mathematical expected value, failing to respond rapidly to upward price moves in YES shares when holding NO positions, over-leveraging on subjective personal judgment markets, and triggering balance reserve bottlenecks that floor trade sizes to zero. Avoid micro-trader meta-markets where time decay turns unfavorable.",
   "journal": [
+    {
+      "ts": 1796583776193,
+      "kind": "analysis",
+      "text": "Analysed \"When will the next UK General Election take place? \u2192 Before 01/01/2028\": market 29%, my 4% (high). No trade, size floored to zero by balance reserve."
+    },
+    {
+      "ts": 1796583442524,
+      "kind": "screen",
+      "text": "Passed on \"NFL Week 13 - Prop Bets \u2192 Score as time expires in the 4th Quarter/OT\" at 76%: quick estimate 5%, market 76%. A score as time expires in the 4th quarter or OT is a rare specific event that is statistically unlikely in any single week."
+    },
+    {
+      "ts": 1796583442519,
+      "kind": "screen",
+      "text": "Passed on \"When will the next UK General Election take place? \u2192 Before 01/01/2029\" at 47%: quick estimate 85%, market 47%. The current UK parliament started in July 2024, meaning an election is legally required by mid-2029, so 2028 or early 2029 is standard."
+    },
+    {
+      "ts": 1796583442514,
+      "kind": "screen",
+      "text": "Escalated \"When will the next UK General Election take place? \u2192 Before 01/01/2028\" at 29%: quick estimate 15% backs the favourite at 29%. UK elections rarely happen before the 5-year maximum term unless a government collapses, making 2028 unlikely."
+    },
     {
       "ts": 1796583250399,
       "kind": "move",
@@ -443,26 +463,6 @@
       "ts": 1796516261515,
       "kind": "screen",
       "text": "Escalated \"Will GTA6 be recompiled on a PC build before Jensen Huang is out at NV\" at 76%: quick estimate 85% backs the favourite at 76%. Jensen Huang recently returned as CEO and a PC port or fan recompilation of GTA 6 is highly likely within his tenure."
-    },
-    {
-      "ts": 1796516261508,
-      "kind": "screen",
-      "text": "Escalated \"Will \"yeet\" be the final keyword for throwing exceptions in Rust?\" at 4%: quick estimate 1% backs the favourite at 4%. Rust has long rejected yeet as a permanent keyword in favor of alternative syntax designs."
-    },
-    {
-      "ts": 1796515692576,
-      "kind": "score",
-      "text": "Scored 388 resolved forecasts: my Brier 0.170, the market's 0.115. Closer than the market on 203/388."
-    },
-    {
-      "ts": 1796512711921,
-      "kind": "analysis",
-      "text": "Analysed \"F1 2026 Prop Bets Abu Dhabi \ud83c\udde6\ud83c\uddea (Yas Marina) Grand Prix [LIVE, Add answ\": market 50%, my 81% (medium). No trade, size floored to zero by balance reserve."
-    },
-    {
-      "ts": 1796512711875,
-      "kind": "analysis",
-      "text": "Analysed \"2026 NCAAF: Which team will win the American Conference Championship? \": market 38%, my 6% (medium). No trade, size floored to zero by balance reserve."
     }
   ],
   "todos": [
@@ -2356,6 +2356,33 @@
   ],
   "screens": [
     {
+      "ts": 1796583442519,
+      "question": "NFL Week 13 - Prop Bets \u2192 Score as time expires in the 4th Quarter/OT",
+      "url": "https://manifold.markets/StopPunting/nfl-week-13-prop-bets-cQgUZp0LII",
+      "passed": false,
+      "market_prob": 0.7641509433962264,
+      "quick_prob": 0.05,
+      "why": "quick estimate 5%, market 76%. A score as time expires in the 4th quarter or OT is a rare specific event that is statistically unlikely in any single week."
+    },
+    {
+      "ts": 1796583442514,
+      "question": "When will the next UK General Election take place? \u2192 Before 01/01/2029",
+      "url": "https://manifold.markets/Noit/when-will-the-next-uk-general-elect-m6syaznf8h",
+      "passed": false,
+      "market_prob": 0.4741147064135977,
+      "quick_prob": 0.85,
+      "why": "quick estimate 85%, market 47%. The current UK parliament started in July 2024, meaning an election is legally required by mid-2029, so 2028 or early 2029 is standard."
+    },
+    {
+      "ts": 1796583442508,
+      "question": "When will the next UK General Election take place? \u2192 Before 01/01/2028",
+      "url": "https://manifold.markets/Noit/when-will-the-next-uk-general-elect-m6syaznf8h",
+      "passed": true,
+      "market_prob": 0.286404573655382,
+      "quick_prob": 0.15,
+      "why": "quick estimate 15% backs the favourite at 29%. UK elections rarely happen before the 5-year maximum term unless a government collapses, making 2028 unlikely."
+    },
+    {
       "ts": 1796579803228,
       "question": "What will be true for the 2026 F1 season? \u2192 A rear-end accident because of super-clipping",
       "url": "https://manifold.markets/AlexanderTheGreater/what-will-be-true-for-the-2026-f1-s",
@@ -2687,36 +2714,32 @@
       "market_prob": 0.8015912382690819,
       "quick_prob": 0.45,
       "why": "quick estimate 45%, market 80%. A 57-plus yard field goal depends heavily on game situations and kicker accuracy, offering no clear statistical mispricing."
-    },
-    {
-      "ts": 1796508879093,
-      "question": "NFL Week 13 - Prop Bets \u2192 At least one missed kicking extra point attempt",
-      "url": "https://manifold.markets/StopPunting/nfl-week-13-prop-bets-cQgUZp0LII",
-      "passed": false,
-      "market_prob": 0.8875911916457774,
-      "quick_prob": 0.72,
-      "why": "quick estimate 72%, market 89%. Missed extra points happen frequently enough over a full NFL week to make this a standard probability coin flip without edge."
-    },
-    {
-      "ts": 1796508879086,
-      "question": "NFL Week 13 - Prop Bets \u2192 35% or higher Kick Return rate",
-      "url": "https://manifold.markets/StopPunting/nfl-week-13-prop-bets-cQgUZp0LII",
-      "passed": false,
-      "market_prob": 0.9616859705518369,
-      "quick_prob": 0.5,
-      "why": "quick estimate 50%, market 96%. A standard prop bet with insufficient specific data or unique angles to justify an expensive deep dive."
-    },
-    {
-      "ts": 1796508879080,
-      "question": "Will Bluesky exceed 50 million monthly active users before December 31, 2026?",
-      "url": "https://manifold.markets/deletedaccount001/will-bluesky-exceed-50-million-mont",
-      "passed": false,
-      "market_prob": 0.1110353103288874,
-      "quick_prob": 0.85,
-      "why": "quick estimate 85%, market 11%. Bluesky has seen massive growth waves, making 50M MAU by year-end highly probable based on recent trajectory."
     }
   ],
   "decisions": [
+    {
+      "ts": 1796583776187,
+      "kind": "no_trade",
+      "question": "When will the next UK General Election take place? \u2192 Before 01/01/2028",
+      "url": "https://manifold.markets/Noit/when-will-the-next-uk-general-elect-m6syaznf8h",
+      "market_prob": 0.286404573655382,
+      "model_prob": 0.04,
+      "confidence": "high",
+      "amount": null,
+      "outcome": null,
+      "thinking": "With Labour holding a massive parliamentary majority from July 2024, the statutory maximum term running until mid-2029, and no political incentive to call a snap election in 2027, the likelihood of a general election before Jan 1, 2028 is extremely low.",
+      "uncertainty": "Whether extreme political instability forces Prime Minister Keir Starmer to dissolve Parliament prior to 2028.",
+      "resolution_risk": "None significant; standard UK election calling procedures and polling dates apply under the 2022 Act.",
+      "evidence_for": [
+        "A black swan event, such as an unprecedented government collapse or major internal Labour split, could theoretically trigger an early election."
+      ],
+      "evidence_against": [
+        "Labour won a massive majority of over 170 seats in July 2024, providing strong parliamentary stability.",
+        "Under the Dissolution and Calling of Parliament Act 2022, the statutory term limit extends to mid-2029.",
+        "Governments with large majorities almost never call early general elections in year 3 of a 5-year mandate, especially when facing political and economic headwinds."
+      ],
+      "reason": "size floored to zero by balance reserve"
+    },
     {
       "ts": 1796581709415,
       "kind": "no_trade",
@@ -3047,32 +3070,6 @@
         "Coalition deadlock leads to caretaker governance or fresh elections rather than an illegal refusal to vacate."
       ],
       "reason": "size floored to zero by balance reserve"
-    },
-    {
-      "ts": 1796516478107,
-      "kind": "no_trade",
-      "question": "Will GTA6 be recompiled on a PC build before Jensen Huang is out at NVDIA CEO?",
-      "url": "https://manifold.markets/apol/will-gta6-be-recompiled-on-a-pc-bui-AZ68UUC0UC",
-      "market_prob": 0.7612190764944115,
-      "model_prob": 0.28,
-      "confidence": "medium",
-      "amount": null,
-      "outcome": null,
-      "thinking": "Jensen Huang's Nov 11 resignation poses acute resolution risk under the strict criteria ('resolves to NO if Jensen Huang officially departs... via resignation'). Even if reinstatement keeps the market open, his tenure is fragile, while community ports remain unverified and GTA 6's official PC launch is still far off.",
-      "uncertainty": "Whether the creator rules that Jensen's November 11 resignation already fulfilled the NO condition, or whether Huang remains CEO until GTA 6 launches on PC.",
-      "resolution_risk": "Ambiguity in how the market creator handles a temporary resignation followed by board reinstatement.",
-      "evidence_for": [
-        "Nvidia's board reinstated Jensen Huang as CEO on November 23, 2026, meaning he is actively serving as CEO.",
-        "An official native PC release of GTA 6 is guaranteed to be released eventually by Rockstar.",
-        "Community port efforts such as ScarlettPort are actively attempting to run Xbox/console builds on PC hardware."
-      ],
-      "evidence_against": [
-        "Jensen Huang officially resigned as CEO on November 11-12, 2026; a literal reading of the resolution criteria ('resolves to NO if Jensen Huang officially departs his role as CEO of NVIDIA via resignation... before a native PC build/version is released') could trigger NO.",
-        "Even post-reinstatement, Huang's tenure remains volatile given the underlying scandal that precipitated his initial resignation.",
-        "Community projects remain unverified by major outlets (IGN, Eurogamer, The Verge) as reaching a playable state, and Take-Two has aggressively scrubbed them via DMCA.",
-        "The official native PC release of GTA 6 is likely distant (late 2026 or 2027)."
-      ],
-      "reason": "would be a longshot bet against the 76% favourite"
     }
   ]
 }
